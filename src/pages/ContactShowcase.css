@@ -1,0 +1,772 @@
+.contactWrap {
+  --contact-black: #171717;
+  --contact-dark: #0d0d0d;
+  --contact-rose: #c58e70;
+  --contact-copper: #a66b4b;
+  --contact-champagne: #e8c3aa;
+  --contact-beige: #f3e4d9;
+  --contact-border: #d8b49d;
+
+  width: 100%;
+  margin: 25px 0;
+  padding: 0;
+}
+
+.contactWrap *,
+.contactWrap *::before,
+.contactWrap *::after {
+  box-sizing: border-box;
+}
+
+.contactWrap .contactCard {
+  position: relative;
+  width: 100%;
+  background: linear-gradient(
+    145deg,
+    #f7f0eb,
+    #f3e4d9
+  );
+  border: 1px solid #d8b49d;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(79, 46, 29, 0.12);
+}
+
+/* CONTACT HEADER */
+
+.contactWrap .contactHeader {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 25px;
+  background: linear-gradient(
+    115deg,
+    #0d0d0d,
+    #171717,
+    #3b2b23
+  );
+  border-bottom: 4px solid #c58e70;
+  overflow: hidden;
+}
+
+.contactWrap .contactHeader::after {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  right: -70px;
+  top: -100px;
+  border: 30px solid rgba(197, 142, 112, 0.1);
+  border-radius: 50%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.contactWrap .contactHeaderIcon {
+  width: 65px;
+  height: 65px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    135deg,
+    #c58e70,
+    #e8c3aa
+  );
+  color: #171717;
+  border: 1px solid #e8c3aa;
+  border-radius: 10px;
+  font-size: 28px;
+  box-shadow: 0 5px 15px rgba(197, 142, 112, 0.18);
+}
+
+.contactWrap .contactHeaderContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.contactWrap .contactEyebrow {
+  display: block;
+  color: #c58e70;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+  line-height: 1.5;
+  margin-bottom: 7px;
+}
+
+.contactWrap .contactHeader h3 {
+  color: #e8c3aa;
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.4;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* INTRODUCTION */
+
+.contactWrap .subText {
+  color: #42332b;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.85;
+  margin: 0;
+  padding: 22px 25px;
+}
+
+/* CONTACT GRID */
+
+.contactWrap .grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 18px;
+  padding: 0 25px 25px;
+}
+
+/* PHONE PANEL */
+
+.contactWrap .contactPhonePanel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 20px;
+  background: linear-gradient(
+    145deg,
+    #c58e70,
+    #e8c3aa
+  );
+  border: 1px solid #a66b4b;
+  border-top: 4px solid #171717;
+  border-radius: 10px;
+}
+
+/* EMAIL PANEL */
+
+.contactWrap .contactEmailPanel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 20px;
+  background: linear-gradient(
+    145deg,
+    #e8c3aa,
+    #f3e4d9
+  );
+  border: 1px solid #d8b49d;
+  border-top: 4px solid #a66b4b;
+  border-radius: 10px;
+}
+
+/* FIELD HEADING */
+
+.contactWrap .contactFieldHeading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.contactWrap .contactFieldIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  background: linear-gradient(
+    135deg,
+    #171717,
+    #332a25
+  );
+  color: #e8c3aa;
+  border-radius: 8px;
+  font-size: 21px;
+}
+
+.contactWrap .fieldLabel {
+  display: block;
+  color: #171717;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.4;
+  margin: 0 0 3px;
+}
+
+.contactWrap .contactFieldHeading p {
+  color: #49362b;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* MOBILE NUMBER ROW */
+
+.contactWrap .phones {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0;
+  margin: 0 0 18px;
+  list-style: none;
+}
+
+.contactWrap .phoneRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+  padding: 12px;
+  background: linear-gradient(
+    135deg,
+    #171717,
+    #332a25
+  );
+  border: 1px solid #a66b4b;
+  border-radius: 8px;
+}
+
+.contactWrap .btnCall {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+  color: #e8c3aa;
+  font-size: 17px;
+  font-weight: 800;
+  text-decoration: none;
+  line-height: 1.5;
+  transition: color 0.3s ease;
+}
+
+.contactWrap .btnCall svg {
+  flex-shrink: 0;
+  color: #c58e70;
+}
+
+.contactWrap .btnCall span {
+  overflow-wrap: anywhere;
+}
+
+.contactWrap .btnCall:hover {
+  color: #ffffff;
+}
+
+/* COPY BUTTON */
+
+.contactWrap .btnGhost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-shrink: 0;
+  min-height: 36px;
+  padding: 8px 12px;
+  background: linear-gradient(
+    135deg,
+    #c58e70,
+    #e8c3aa
+  );
+  color: #171717;
+  border: 1px solid #a66b4b;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.contactWrap .btnGhost:hover {
+  background: #f3e4d9;
+  color: #171717;
+}
+
+/* WHATSAPP AND CALL BUTTONS */
+
+.contactWrap .ctaRow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: auto;
+}
+
+.contactWrap .btnWhats,
+.contactWrap .btnPrimary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 12px 10px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.contactWrap .btnWhats {
+  background: linear-gradient(
+    135deg,
+    #128c4e,
+    #075e54
+  );
+  border: 1px solid #128c4e;
+  color: #ffffff;
+}
+
+.contactWrap .btnWhats i {
+  font-size: 19px;
+}
+
+.contactWrap .btnWhats:hover {
+  background: #075e54;
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(7, 94, 84, 0.22);
+}
+
+.contactWrap .btnPrimary {
+  background: linear-gradient(
+    135deg,
+    #171717,
+    #332a25
+  );
+  border: 1px solid #171717;
+  color: #e8c3aa;
+}
+
+.contactWrap .btnPrimary:hover {
+  background: #0d0d0d;
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(23, 23, 23, 0.18);
+}
+
+/* EMAIL ROW */
+
+.contactWrap .emailRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  padding: 12px;
+  background: linear-gradient(
+    135deg,
+    #171717,
+    #332a25
+  );
+  border: 1px solid #a66b4b;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.contactWrap .emailLink {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex: 1;
+  min-width: 0;
+  color: #e8c3aa;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.7;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contactWrap .emailLink i {
+  color: #c58e70;
+  flex-shrink: 0;
+  font-size: 16px;
+}
+
+.contactWrap .emailLink span {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.contactWrap .emailLink:hover {
+  color: #ffffff;
+}
+
+/* SERVICE HIGHLIGHTS */
+
+.contactWrap .bullets {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.contactWrap .bullets li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 10px;
+  background: rgba(166, 107, 75, 0.09);
+  border: 1px solid rgba(166, 107, 75, 0.18);
+  border-left: 3px solid #a66b4b;
+  border-radius: 5px;
+  color: #292524;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.contactWrap .bullets li i {
+  color: #75472f;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+/* COPY STATUS */
+
+.contactWrap .contactCopyStatus {
+  color: #75472f;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 0 25px;
+}
+
+.contactWrap .contactCopyStatus:not(:empty) {
+  padding-bottom: 15px;
+}
+
+/* BOTTOM BRAND BANNER */
+
+.contactWrap .contactBottom {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px 25px;
+  background: linear-gradient(
+    115deg,
+    #171717,
+    #332a25
+  );
+  border-top: 1px solid #a66b4b;
+}
+
+.contactWrap .contactBottomIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  background: linear-gradient(
+    135deg,
+    #c58e70,
+    #e8c3aa
+  );
+  color: #171717;
+  border-radius: 8px;
+  font-size: 22px;
+}
+
+.contactWrap .contactBottomContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.contactWrap .contactBottomContent h4 {
+  color: #e8c3aa;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.4;
+  margin: 0 0 5px;
+}
+
+.contactWrap .contactBottomContent p {
+  color: #f3e4d9;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* BOTTOM COLOUR STRIP */
+
+.contactWrap .contactColorStrip {
+  display: flex;
+  width: 100%;
+  height: 5px;
+}
+
+.contactWrap .contactColorStrip span:nth-child(1) {
+  width: 35%;
+  background: #a66b4b;
+}
+
+.contactWrap .contactColorStrip span:nth-child(2) {
+  width: 40%;
+  background: #e8c3aa;
+}
+
+.contactWrap .contactColorStrip span:nth-child(3) {
+  width: 25%;
+  background: #c58e70;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.contactWrap a:focus-visible,
+.contactWrap button:focus-visible {
+  outline: 3px solid #a66b4b;
+  outline-offset: 3px;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 1199px) {
+  .contactWrap .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contactWrap .emailLink {
+    font-size: 15px;
+  }
+
+  .contactWrap .btnCall {
+    font-size: 19px;
+  }
+}
+
+@media (max-width: 991px) {
+  .contactWrap .contactHeader {
+    padding: 22px;
+  }
+
+  .contactWrap .contactHeader h3 {
+    font-size: 22px;
+  }
+
+  .contactWrap .subText {
+    padding: 20px;
+    font-size: 14px;
+  }
+
+  .contactWrap .grid {
+    gap: 15px;
+    padding: 0 20px 20px;
+  }
+
+  .contactWrap .contactPhonePanel,
+  .contactWrap .contactEmailPanel {
+    padding: 18px;
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 767px) {
+  .contactWrap {
+    margin: 18px 0;
+  }
+
+  .contactWrap .contactCard {
+    border-radius: 10px;
+  }
+
+  .contactWrap .contactHeader {
+    padding: 18px 14px;
+    gap: 12px;
+    border-bottom-width: 3px;
+  }
+
+  .contactWrap .contactHeaderIcon {
+    width: 48px;
+    height: 48px;
+    font-size: 22px;
+    border-radius: 7px;
+  }
+
+  .contactWrap .contactEyebrow {
+    font-size: 9px;
+    letter-spacing: 0.7px;
+    margin-bottom: 5px;
+  }
+
+  .contactWrap .contactHeader h3 {
+    font-size: 19px;
+    line-height: 1.4;
+  }
+
+  .contactWrap .subText {
+    padding: 16px 14px;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .contactWrap .grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 13px;
+    padding: 0 12px 15px;
+  }
+
+  .contactWrap .contactPhonePanel,
+  .contactWrap .contactEmailPanel {
+    padding: 14px 12px;
+    border-radius: 8px;
+  }
+
+  .contactWrap .contactFieldHeading {
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  .contactWrap .contactFieldIcon {
+    width: 42px;
+    height: 42px;
+    font-size: 18px;
+  }
+
+  .contactWrap .fieldLabel {
+    font-size: 16px;
+  }
+
+  .contactWrap .contactFieldHeading p {
+    font-size: 11px;
+  }
+
+  .contactWrap .phoneRow,
+  .contactWrap .emailRow {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .contactWrap .btnCall {
+    font-size: 16px;
+    gap: 8px;
+  }
+
+  .contactWrap .btnCall svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .contactWrap .btnGhost {
+    padding: 7px 9px;
+    font-size: 11px;
+    gap: 5px;
+  }
+
+  .contactWrap .ctaRow {
+    gap: 8px;
+  }
+
+  .contactWrap .btnWhats,
+  .contactWrap .btnPrimary {
+    min-height: 45px;
+    padding: 10px 7px;
+    font-size: 12px;
+    gap: 6px;
+  }
+
+  .contactWrap .btnWhats i {
+    font-size: 17px;
+  }
+
+  .contactWrap .emailLink {
+    font-size: 12px;
+    gap: 7px;
+  }
+
+  .contactWrap .emailLink i {
+    font-size: 13px;
+  }
+
+  .contactWrap .bullets li {
+    font-size: 11px;
+    padding: 8px;
+  }
+
+  .contactWrap .contactCopyStatus {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .contactWrap .contactBottom {
+    padding: 16px 14px;
+    gap: 11px;
+  }
+
+  .contactWrap .contactBottomIcon {
+    width: 42px;
+    height: 42px;
+    font-size: 19px;
+  }
+
+  .contactWrap .contactBottomContent h4 {
+    font-size: 15px;
+  }
+
+  .contactWrap .contactBottomContent p {
+    font-size: 11px;
+  }
+}
+
+/* SMALL MOBILE DEVICES */
+
+@media (max-width: 380px) {
+  .contactWrap .contactHeader h3 {
+    font-size: 17px;
+  }
+
+  .contactWrap .contactHeaderIcon {
+    width: 42px;
+    height: 42px;
+    font-size: 19px;
+  }
+
+  .contactWrap .btnCall {
+    font-size: 14px;
+  }
+
+  .contactWrap .btnWhats,
+  .contactWrap .btnPrimary {
+    font-size: 11px;
+  }
+
+  .contactWrap .emailLink {
+    font-size: 11px;
+  }
+
+  .contactWrap .btnGhost {
+    padding: 6px 8px;
+    font-size: 10px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .contactWrap *,
+  .contactWrap *::before,
+  .contactWrap *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .contactWrap .btnWhats:hover,
+  .contactWrap .btnPrimary:hover {
+    transform: none;
+  }
+}

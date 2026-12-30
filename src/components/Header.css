@@ -1,0 +1,1860 @@
+/* ==========================================
+   PUNE MUMBAI CAB SERVICES
+   PREMIUM RESPONSIVE HEADER
+========================================== */
+
+.nt-header,
+.nt-mobile-drawer {
+    --nt-black: #171717;
+    --nt-dark: #0d0d0d;
+    --nt-brown: #292524;
+    --nt-rose: #c58e70;
+    --nt-copper: #a66b4b;
+    --nt-champagne: #e8c3aa;
+    --nt-cream: #f7f0eb;
+    --nt-surface: #f3e4d9;
+    --nt-border: #d8b49d;
+    --nt-muted: #78675d;
+    --nt-white: #ffffff;
+}
+
+.nt-header *,
+.nt-mobile-drawer * {
+    box-sizing: border-box;
+}
+
+.nt-header {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    background: #ffffff;
+    z-index: 1030;
+}
+
+.nt-header a,
+.nt-mobile-drawer a {
+    text-decoration: none;
+}
+
+/* ==========================================
+   DESKTOP TOP HEADER
+========================================== */
+
+.nt-header .header-top {
+    position: relative;
+    width: 100%;
+    padding: 10px 0 !important;
+
+    background: linear-gradient(
+        110deg,
+        #0d0d0d,
+        #292524,
+        #171717
+    ) !important;
+
+    border-bottom: 1px solid #c58e70;
+}
+
+.nt-header .header-top-contact {
+    width: 100%;
+}
+
+.nt-header .header-top-contact ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 30px;
+
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nt-header .header-top-contact ul li {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.nt-header .header-top-contact ul li a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #e8c3aa !important;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+
+    transition: color 0.3s ease;
+}
+
+.nt-header .header-top-contact ul li a span {
+    color: #e8c3aa !important;
+}
+
+.nt-header .header-top-contact ul li a i {
+    color: #c58e70 !important;
+    font-size: 15px;
+}
+
+.nt-header .header-top-contact ul li a:hover,
+.nt-header .header-top-contact ul li a:hover span {
+    color: #ffffff !important;
+}
+
+/* ==========================================
+   DESKTOP SOCIAL ICONS
+========================================== */
+
+.nt-header .ysc-social-icons {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 8px !important;
+}
+
+.nt-header .ysc-social-icons a {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+
+    width: 30px;
+    height: 30px;
+
+    background: rgba(197, 142, 112, 0.1);
+
+    border: 1px solid rgba(197, 142, 112, 0.4);
+    border-radius: 6px;
+
+    transition: all 0.3s ease;
+}
+
+.nt-header .ysc-social-icons a i {
+    color: #e8c3aa !important;
+    font-size: 13px !important;
+}
+
+.nt-header .ysc-social-icons a:hover {
+    background: #e8c3aa;
+    border-color: #e8c3aa;
+    transform: translateY(-2px);
+}
+
+.nt-header .ysc-social-icons a:hover i {
+    color: #171717 !important;
+}
+
+/* ==========================================
+   DESKTOP MAIN NAVIGATION
+========================================== */
+
+.nt-header .main-navigation {
+    position: relative;
+    width: 100%;
+
+    background: #ffffff;
+
+    border-bottom: 3px solid #c58e70;
+
+    box-shadow: 0 5px 20px rgba(23, 23, 23, 0.07);
+}
+
+.nt-header .main-navigation .navbar {
+    padding: 9px 0;
+    min-height: 95px;
+}
+
+.nt-header .main-navigation .navbar > .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: nowrap;
+    gap: 25px;
+
+    max-width: 1440px;
+    min-width: 0;
+
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+/* ==========================================
+   ORIGINAL COMPANY LOGO
+========================================== */
+
+.nt-header .main-navigation .navbar > .container > a {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.nt-header .logoo {
+    display: block;
+
+    width: 190px;
+    max-width: 100%;
+    height: 80px;
+
+    object-fit: contain;
+
+    padding: 0;
+    margin: 0;
+}
+
+/* ==========================================
+   DESKTOP NAVIGATION LINKS
+========================================== */
+
+.nt-header .main-navigation .navbar-nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+
+    flex-wrap: nowrap;
+    gap: 4px;
+
+    margin-left: auto !important;
+    margin-right: 0 !important;
+
+    min-width: 0;
+}
+
+.nt-header .main-navigation .navbar-nav > .nav-item {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.nt-header .main-navigation .navbar-nav .nav-link {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 45px;
+
+    padding: 11px 12px !important;
+
+    color: #292524 !important;
+    background: transparent;
+
+    border-radius: 7px;
+
+    font-size: 13px;
+    font-weight: 700 !important;
+    line-height: 1.5;
+
+    white-space: nowrap;
+
+    transition:
+        color 0.3s ease,
+        background 0.3s ease;
+}
+
+.nt-header .main-navigation .navbar-nav .nav-link:hover {
+    color: #a66b4b !important;
+    background: #f7f0eb;
+}
+
+/* Active Navigation */
+
+.nt-header .main-navigation .navbar-nav .nav-link.active,
+.nt-header .main-navigation .navbar-nav .dropdown.show > .nav-link {
+    background: linear-gradient(
+        135deg,
+        #171717,
+        #292524
+    );
+
+    color: #e8c3aa !important;
+}
+
+.nt-header .main-navigation .navbar-nav .nav-link.active::before {
+    content: "";
+
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 4px;
+
+    height: 2px;
+
+    background: #c58e70;
+    border-radius: 5px;
+}
+
+/* ==========================================
+   DESKTOP DROPDOWN ARROW
+========================================== */
+
+.nt-header .main-navigation .dropdown-toggle::after {
+    margin-left: 7px;
+
+    border-top: 4px solid currentColor;
+    border-right: 4px solid transparent;
+    border-left: 4px solid transparent;
+    border-bottom: 0;
+
+    transition: transform 0.3s ease;
+}
+
+.nt-header .main-navigation .dropdown.show
+.dropdown-toggle::after {
+    transform: rotate(180deg);
+}
+
+/* ==========================================
+   DESKTOP DROPDOWN MENU
+========================================== */
+
+.nt-header .main-navigation .dropdown-menu {
+    min-width: 255px;
+
+    padding: 9px;
+    margin-top: 8px;
+
+    background: linear-gradient(
+        145deg,
+        #171717,
+        #292524
+    );
+
+    border: 1px solid #c58e70;
+    border-top: 3px solid #c58e70;
+    border-radius: 10px;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+
+    overflow: hidden;
+}
+
+.nt-header .main-navigation .navbar-nav >
+.dropdown:last-child .dropdown-menu {
+    left: auto;
+    right: 0;
+}
+
+.nt-header .main-navigation .dropdown-item {
+    position: relative;
+
+    display: block;
+
+    padding: 12px 13px 12px 27px;
+
+    background: transparent;
+
+    color: #f3e4d9 !important;
+
+    border-bottom: 1px solid rgba(197, 142, 112, 0.15);
+    border-radius: 5px;
+
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.6;
+
+    white-space: normal;
+
+    transition: all 0.25s ease;
+}
+
+.nt-header .main-navigation .dropdown-item:last-child {
+    border-bottom: 0;
+}
+
+.nt-header .main-navigation .dropdown-item::before {
+    content: "";
+
+    position: absolute;
+    left: 12px;
+    top: 50%;
+
+    width: 5px;
+    height: 5px;
+
+    background: #c58e70;
+    border-radius: 50%;
+
+    transform: translateY(-50%);
+}
+
+.nt-header .main-navigation .dropdown-item:hover,
+.nt-header .main-navigation .dropdown-item.active {
+    background: #e8c3aa;
+    color: #171717 !important;
+    padding-left: 31px;
+}
+
+.nt-header .main-navigation .dropdown-item:hover::before,
+.nt-header .main-navigation .dropdown-item.active::before {
+    background: #171717;
+}
+
+/* ==========================================
+   MOBILE HEADER
+========================================== */
+
+.nt-header .nt-mobile-header {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+
+    background: #ffffff;
+
+    box-shadow: 0 4px 18px rgba(23, 23, 23, 0.08);
+}
+
+/* Mobile Top Contact Bar */
+
+.nt-header .nt-mobile-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 16px;
+
+    width: 100%;
+    min-height: 36px;
+
+    padding: 8px 12px;
+
+    background: linear-gradient(
+        110deg,
+        #0d0d0d,
+        #292524,
+        #171717
+    );
+}
+
+.nt-header .nt-mobile-topbar a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    color: #e8c3aa !important;
+
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+
+    white-space: nowrap;
+}
+
+.nt-header .nt-mobile-topbar a i {
+    color: #c58e70;
+    font-size: 13px;
+}
+
+.nt-header .nt-mobile-topbar a:last-child i {
+    color: #25d366;
+    font-size: 17px;
+}
+
+.nt-mobile-top-divider {
+    display: block;
+    flex-shrink: 0;
+
+    width: 1px;
+    height: 15px;
+
+    background: rgba(232, 195, 170, 0.5);
+}
+
+/* ==========================================
+   MOBILE LOGO AND MENU AREA
+========================================== */
+
+.nt-header .nt-mobile-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    width: 100%;
+    min-height: 80px;
+
+    padding: 8px 16px;
+
+    background: #ffffff;
+}
+
+.nt-mobile-logo {
+    display: flex;
+    align-items: center;
+
+    flex: 1;
+    min-width: 0;
+}
+
+.nt-mobile-logo img {
+    display: block;
+
+    width: 165px;
+    max-width: 100%;
+    height: 66px;
+
+    object-fit: contain;
+    object-position: left center;
+}
+
+.nt-mobile-header-actions {
+    display: flex;
+    align-items: center;
+
+    flex-shrink: 0;
+    gap: 10px;
+}
+
+/* ==========================================
+   MOBILE CALL ICON
+========================================== */
+
+.nt-mobile-call-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 43px;
+    height: 43px;
+
+    background: #f7f0eb;
+
+    color: #a66b4b !important;
+
+    border: 1px solid #d8b49d;
+    border-radius: 12px;
+
+    font-size: 18px;
+
+    box-shadow: 0 3px 8px rgba(166, 107, 75, 0.1);
+
+    transition: all 0.3s ease;
+}
+
+.nt-mobile-call-icon:hover {
+    background: #e8c3aa;
+    color: #171717 !important;
+}
+
+/* ==========================================
+   UNIQUE MOBILE HAMBURGER BUTTON
+========================================== */
+
+.nt-mobile-menu-toggle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+
+    width: 46px;
+    height: 46px;
+
+    padding: 10px;
+
+    background: linear-gradient(
+        145deg,
+        #171717,
+        #292524
+    );
+
+    border: 1px solid #c58e70;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(23, 23, 23, 0.18);
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.nt-mobile-menu-toggle span {
+    display: block;
+
+    width: 23px;
+    height: 2px;
+
+    background: #e8c3aa;
+    border-radius: 5px;
+
+    transition: all 0.3s ease;
+}
+
+.nt-mobile-menu-toggle span:nth-child(2) {
+    width: 17px;
+    align-self: flex-end;
+}
+
+.nt-mobile-menu-toggle span:nth-child(3) {
+    width: 20px;
+    align-self: flex-start;
+}
+
+.nt-mobile-menu-toggle:hover {
+    background: #a66b4b;
+}
+
+.nt-mobile-menu-toggle:hover span {
+    width: 23px;
+    background: #ffffff;
+}
+
+/* ==========================================
+   PREMIUM HEADER COLOUR STRIP
+========================================== */
+
+.nt-header-color-strip {
+    display: flex;
+
+    flex-shrink: 0;
+
+    width: 100%;
+    height: 4px;
+
+    overflow: hidden;
+}
+
+.nt-header-color-strip span:nth-child(1) {
+    width: 40%;
+    background: #171717;
+}
+
+.nt-header-color-strip span:nth-child(2) {
+    width: 35%;
+    background: #c58e70;
+}
+
+.nt-header-color-strip span:nth-child(3) {
+    width: 25%;
+    background: #e8c3aa;
+}
+
+/* ==========================================
+   MOBILE OFFCANVAS DRAWER
+========================================== */
+
+.nt-mobile-drawer.offcanvas {
+    --bs-offcanvas-width: 400px;
+    --bs-offcanvas-bg: #f7f0eb;
+    --bs-offcanvas-color: #171717;
+    --bs-offcanvas-zindex: 1060;
+
+    display: flex;
+    flex-direction: column;
+
+    width: min(400px, 94vw) !important;
+    max-width: 100vw !important;
+
+    height: 100%;
+    height: 100dvh;
+
+    background: #f7f0eb !important;
+
+    border-left: 1px solid #c58e70 !important;
+
+    box-shadow: -10px 0 40px rgba(0, 0, 0, 0.2);
+
+    overflow: hidden;
+
+    z-index: 1060 !important;
+}
+
+/* Offcanvas Backdrop */
+
+.offcanvas-backdrop.show {
+    opacity: 0.65;
+}
+
+/* ==========================================
+   DRAWER HEADER
+========================================== */
+
+.nt-mobile-drawer .nt-drawer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex-shrink: 0;
+    gap: 15px;
+
+    min-height: 92px;
+
+    padding: 12px 18px;
+
+    background: #ffffff;
+
+    border-bottom: 0;
+}
+
+.nt-drawer-logo {
+    display: flex;
+    align-items: center;
+
+    flex: 1;
+    min-width: 0;
+}
+
+.nt-drawer-logo img {
+    display: block;
+
+    width: 180px;
+    max-width: 100%;
+    height: 68px;
+
+    object-fit: contain;
+    object-position: left center;
+}
+
+/* Close Button */
+
+.nt-drawer-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 40px;
+    height: 40px;
+
+    padding: 0;
+
+    background: linear-gradient(
+        135deg,
+        #171717,
+        #292524
+    );
+
+    color: #e8c3aa;
+
+    border: 1px solid #c58e70;
+    border-radius: 10px;
+
+    font-size: 21px;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.nt-drawer-close:hover {
+    background: #a66b4b;
+    color: #ffffff;
+    transform: rotate(8deg);
+}
+
+/* ==========================================
+   SCROLLABLE DRAWER BODY
+========================================== */
+
+.nt-mobile-drawer .nt-drawer-body {
+    flex: 1 1 auto;
+
+    min-height: 0;
+    min-width: 0;
+
+    padding: 17px;
+
+    background: linear-gradient(
+        180deg,
+        #f7f0eb,
+        #ffffff,
+        #f7f0eb
+    );
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    overscroll-behavior-y: contain;
+
+    scrollbar-width: thin;
+    scrollbar-color: #c58e70 #f3e4d9;
+}
+
+.nt-drawer-body::-webkit-scrollbar {
+    width: 4px;
+}
+
+.nt-drawer-body::-webkit-scrollbar-track {
+    background: #f3e4d9;
+}
+
+.nt-drawer-body::-webkit-scrollbar-thumb {
+    background: #c58e70;
+    border-radius: 10px;
+}
+
+/* ==========================================
+   PREMIUM WELCOME CARD
+========================================== */
+
+.nt-drawer-welcome {
+    position: relative;
+
+    padding: 22px 17px;
+
+    background: linear-gradient(
+        125deg,
+        #0d0d0d,
+        #292524,
+        #51372a
+    );
+
+    border: 1px solid #c58e70;
+    border-radius: 15px;
+
+    box-shadow: 0 6px 18px rgba(23, 23, 23, 0.15);
+
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.nt-drawer-welcome::before {
+    content: "";
+
+    position: absolute;
+    top: -60px;
+    right: -55px;
+
+    width: 150px;
+    height: 150px;
+
+    border: 22px solid rgba(197, 142, 112, 0.1);
+    border-radius: 50%;
+
+    z-index: -1;
+}
+
+.nt-drawer-welcome-subtitle {
+    position: relative;
+
+    display: block;
+
+    color: #e8c3aa;
+
+    font-size: 9px;
+    font-weight: 700;
+    line-height: 1.7;
+    letter-spacing: 0.8px;
+
+    margin-bottom: 10px;
+}
+
+.nt-drawer-welcome h3 {
+    position: relative;
+
+    color: #ffffff;
+
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.3;
+
+    margin: 0 0 10px;
+}
+
+.nt-drawer-welcome p {
+    position: relative;
+
+    color: #e8c3aa;
+
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+.nt-drawer-bg-icon {
+    position: absolute;
+    right: 12px;
+    bottom: 5px;
+
+    color: #e8c3aa;
+
+    font-size: 75px;
+
+    opacity: 0.08;
+    transform: rotate(-15deg);
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* ==========================================
+   MENU SECTION LABEL
+========================================== */
+
+.nt-drawer-menu-label {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    margin: 25px 0 13px;
+}
+
+.nt-drawer-menu-label span:first-child {
+    color: #a66b4b;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    white-space: nowrap;
+}
+
+.nt-drawer-menu-label span:last-child {
+    flex: 1;
+
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        #c58e70,
+        transparent
+    );
+}
+
+/* ==========================================
+   MOBILE NAVIGATION CARDS
+========================================== */
+
+.nt-drawer-navigation {
+    display: flex;
+    flex-direction: column;
+
+    gap: 9px;
+
+    width: 100%;
+    min-width: 0;
+}
+
+.nt-drawer-menu-item {
+    width: 100%;
+    min-width: 0;
+}
+
+.nt-drawer-menu-link {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 61px;
+
+    padding: 9px 12px 9px 9px;
+
+    background: #ffffff;
+
+    color: #171717 !important;
+
+    border: 1px solid #e5d4c8;
+    border-radius: 11px;
+
+    font-family: inherit;
+
+    text-align: left;
+
+    box-shadow: 0 3px 9px rgba(41, 37, 36, 0.04);
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+/* ==========================================
+   UNIQUE ALTERNATING MENU ICONS
+========================================== */
+
+.nt-drawer-menu-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 41px;
+    height: 41px;
+
+    border-radius: 9px;
+
+    font-size: 17px;
+
+    transition: all 0.25s ease;
+}
+
+.nt-menu-theme-1 .nt-drawer-menu-icon {
+    background: linear-gradient(
+        135deg,
+        #171717,
+        #292524
+    );
+
+    color: #e8c3aa;
+
+    border: 1px solid #c58e70;
+}
+
+.nt-menu-theme-2 .nt-drawer-menu-icon {
+    background: linear-gradient(
+        135deg,
+        #c58e70,
+        #e8c3aa
+    );
+
+    color: #171717;
+
+    border: 1px solid #d8b49d;
+}
+
+.nt-menu-theme-3 .nt-drawer-menu-icon {
+    background: linear-gradient(
+        135deg,
+        #a66b4b,
+        #754129
+    );
+
+    color: #ffffff;
+
+    border: 1px solid #c58e70;
+}
+
+/* Menu Title */
+
+.nt-drawer-menu-title {
+    flex: 1;
+
+    min-width: 0;
+
+    color: inherit;
+
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+
+    overflow-wrap: break-word;
+}
+
+/* Menu Arrow */
+
+.nt-drawer-arrow {
+    flex-shrink: 0;
+
+    color: #a66b4b;
+
+    font-size: 11px;
+
+    transition:
+        transform 0.25s ease,
+        color 0.25s ease;
+}
+
+/* ==========================================
+   ACTIVE AND EXPANDED MOBILE MENU
+========================================== */
+
+.nt-drawer-menu-link:hover {
+    background: #f3e4d9;
+    border-color: #c58e70;
+}
+
+.nt-drawer-menu-link.nt-menu-active,
+.nt-drawer-menu-link.nt-menu-expanded {
+    background: linear-gradient(
+        135deg,
+        #171717,
+        #292524
+    );
+
+    color: #e8c3aa !important;
+
+    border-color: #c58e70;
+
+    box-shadow: 0 5px 15px rgba(23, 23, 23, 0.13);
+}
+
+.nt-drawer-menu-link.nt-menu-active
+.nt-drawer-menu-icon,
+.nt-drawer-menu-link.nt-menu-expanded
+.nt-drawer-menu-icon {
+    background: linear-gradient(
+        135deg,
+        #c58e70,
+        #e8c3aa
+    );
+
+    color: #171717;
+    border-color: #e8c3aa;
+}
+
+.nt-drawer-menu-link.nt-menu-active
+.nt-drawer-arrow,
+.nt-drawer-menu-link.nt-menu-expanded
+.nt-drawer-arrow {
+    color: #e8c3aa;
+}
+
+.nt-drawer-menu-link.nt-menu-expanded
+.nt-drawer-arrow {
+    transform: rotate(180deg);
+}
+
+/* ==========================================
+   MOBILE DROPDOWN SUBMENU
+========================================== */
+
+.nt-drawer-submenu {
+    position: relative;
+
+    margin: 7px 0 4px 19px;
+    padding: 6px 8px 6px 13px;
+
+    background: #f3e4d9;
+
+    border-left: 2px solid #c58e70;
+    border-radius: 0 9px 9px 0;
+}
+
+.nt-drawer-submenu[hidden] {
+    display: none !important;
+}
+
+.nt-drawer-submenu.nt-submenu-open {
+    display: flex;
+    flex-direction: column;
+
+    gap: 3px;
+
+    animation: ntSubmenuOpen 0.25s ease both;
+}
+
+@keyframes ntSubmenuOpen {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.nt-drawer-submenu-link {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+
+    padding: 10px 8px;
+
+    color: #51372a !important;
+
+    border-bottom: 1px solid rgba(166, 107, 75, 0.12);
+    border-radius: 5px;
+
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.6;
+
+    transition: all 0.25s ease;
+}
+
+.nt-drawer-submenu-link:last-child {
+    border-bottom: 0;
+}
+
+.nt-submenu-dot {
+    flex-shrink: 0;
+
+    width: 6px;
+    height: 6px;
+
+    background: #a66b4b;
+    border-radius: 50%;
+}
+
+.nt-drawer-submenu-link > span:nth-child(2) {
+    flex: 1;
+    min-width: 0;
+
+    overflow-wrap: break-word;
+}
+
+.nt-drawer-submenu-link > i {
+    flex-shrink: 0;
+
+    color: #a66b4b;
+
+    font-size: 11px;
+}
+
+.nt-drawer-submenu-link:hover,
+.nt-drawer-submenu-link.nt-submenu-active {
+    background: #171717;
+
+    color: #e8c3aa !important;
+
+    border-color: transparent;
+}
+
+.nt-drawer-submenu-link:hover i,
+.nt-drawer-submenu-link.nt-submenu-active i {
+    color: #e8c3aa;
+}
+
+.nt-drawer-submenu-link:hover .nt-submenu-dot,
+.nt-drawer-submenu-link.nt-submenu-active .nt-submenu-dot {
+    background: #e8c3aa;
+}
+
+/* ==========================================
+   POPULAR CAB ROUTES CARD
+========================================== */
+
+.nt-drawer-popular-routes {
+    position: relative;
+
+    margin-top: 25px;
+    padding: 17px;
+
+    background: linear-gradient(
+        135deg,
+        #f3e4d9,
+        #f7f0eb
+    );
+
+    border: 1px solid #d8b49d;
+    border-radius: 13px;
+
+    overflow: hidden;
+}
+
+.nt-drawer-popular-routes h4 {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    color: #171717;
+
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.5;
+
+    margin: 0 0 12px;
+}
+
+.nt-drawer-popular-routes h4 i {
+    color: #a66b4b;
+    font-size: 18px;
+}
+
+.nt-drawer-popular-routes > a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    min-height: 42px;
+
+    padding: 11px 0;
+
+    color: #51372a !important;
+
+    border-bottom: 1px dashed #d8b49d;
+
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.6;
+
+    transition: color 0.25s ease;
+}
+
+.nt-drawer-popular-routes > a:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+.nt-drawer-popular-routes > a span {
+    flex: 1;
+    min-width: 0;
+}
+
+.nt-drawer-popular-routes > a i {
+    flex-shrink: 0;
+
+    color: #a66b4b;
+
+    font-size: 12px;
+
+    transition: transform 0.25s ease;
+}
+
+.nt-drawer-popular-routes > a:hover {
+    color: #a66b4b !important;
+}
+
+.nt-drawer-popular-routes > a:hover i {
+    transform: translateX(3px);
+}
+
+/* ==========================================
+   MOBILE DRAWER CONTACT DETAILS
+========================================== */
+
+.nt-drawer-contact {
+    position: relative;
+
+    margin: 20px 0 5px;
+    padding: 18px 15px;
+
+    background: linear-gradient(
+        145deg,
+        #171717,
+        #292524
+    );
+
+    border: 1px solid #c58e70;
+    border-radius: 13px;
+}
+
+.nt-drawer-contact h4 {
+    color: #e8c3aa;
+
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.5;
+
+    margin: 0 0 15px;
+}
+
+.nt-drawer-contact > a {
+    display: flex;
+    align-items: center;
+
+    gap: 11px;
+
+    width: 100%;
+    min-width: 0;
+
+    padding: 13px 0;
+
+    border-bottom: 1px solid rgba(197, 142, 112, 0.2);
+}
+
+.nt-drawer-contact > a:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.nt-drawer-contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 39px;
+    height: 39px;
+
+    background: linear-gradient(
+        135deg,
+        #c58e70,
+        #e8c3aa
+    );
+
+    color: #171717;
+
+    border-radius: 9px;
+
+    font-size: 16px;
+}
+
+.nt-drawer-contact > a > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.nt-drawer-contact small {
+    display: block;
+
+    color: #c8b3a5;
+
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 1.5;
+
+    margin-bottom: 4px;
+}
+
+.nt-drawer-contact strong {
+    display: block;
+
+    color: #ffffff;
+
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.6;
+
+    overflow-wrap: anywhere;
+}
+
+.nt-drawer-contact > a:hover strong {
+    color: #e8c3aa;
+}
+
+/* ==========================================
+   FIXED MOBILE DRAWER FOOTER
+========================================== */
+
+.nt-drawer-footer {
+    position: relative;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    flex-shrink: 0;
+
+    gap: 10px;
+
+    width: 100%;
+
+    padding: 14px 15px;
+    padding-bottom: calc(
+        14px + env(safe-area-inset-bottom, 0px)
+    );
+
+    background: #171717;
+
+    border-top: 2px solid #c58e70;
+
+    box-shadow: 0 -5px 18px rgba(23, 23, 23, 0.1);
+
+    z-index: 2;
+}
+
+.nt-drawer-footer a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 49px;
+
+    padding: 12px 8px;
+
+    border-radius: 9px;
+
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.5;
+
+    white-space: nowrap;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+/* Call Now Button */
+
+.nt-drawer-call-btn {
+    background: linear-gradient(
+        135deg,
+        #c58e70,
+        #e8c3aa
+    );
+
+    color: #171717 !important;
+
+    border: 1px solid #e8c3aa;
+}
+
+.nt-drawer-call-btn i {
+    font-size: 17px;
+}
+
+.nt-drawer-call-btn:hover {
+    background: #ffffff;
+    color: #171717 !important;
+}
+
+/* WhatsApp Button */
+
+.nt-drawer-whatsapp-btn {
+    background: linear-gradient(
+        135deg,
+        #168b49,
+        #075e54
+    );
+
+    color: #ffffff !important;
+
+    border: 1px solid #25d366;
+}
+
+.nt-drawer-whatsapp-btn i {
+    font-size: 22px;
+}
+
+.nt-drawer-whatsapp-btn:hover {
+    background: #128c7e;
+    color: #ffffff !important;
+}
+
+/* ==========================================
+   LARGE DESKTOP RESPONSIVE
+========================================== */
+
+@media (min-width: 1400px) {
+
+    .nt-header .main-navigation .navbar-nav {
+        gap: 7px;
+    }
+
+    .nt-header .main-navigation .navbar-nav .nav-link {
+        font-size: 18px;
+        padding: 12px 15px !important;
+    }
+
+    .nt-header .logoo {
+        width: 210px;
+        height: 85px;
+    }
+}
+
+/* ==========================================
+   MEDIUM DESKTOP RESPONSIVE
+========================================== */
+
+@media (min-width: 1200px) and (max-width: 1399px) {
+
+    .nt-header .main-navigation .navbar > .container {
+        gap: 15px;
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .nt-header .logoo {
+        width: 170px;
+        height: 75px;
+    }
+
+    .nt-header .main-navigation .navbar-nav {
+        gap: 3px;
+    }
+
+    .nt-header .main-navigation .navbar-nav .nav-link {
+        font-size: 16px;
+        padding: 10px 9px !important;
+    }
+}
+
+/* ==========================================
+   SMALL DESKTOP RESPONSIVE
+========================================== */
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+    .nt-header .header-top-contact ul {
+        gap: 20px;
+    }
+
+    .nt-header .header-top-contact ul li a {
+        font-size: 12px;
+    }
+
+    .nt-header .main-navigation .navbar {
+        min-height: 80px;
+    }
+
+    .nt-header .main-navigation .navbar > .container {
+        gap: 10px;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .nt-header .logoo {
+        width: 135px;
+        height: 65px;
+    }
+
+    .nt-header .main-navigation .navbar-nav {
+        gap: 2px;
+    }
+
+    .nt-header .main-navigation .navbar-nav .nav-link {
+        font-size: 11px;
+        padding: 10px 6px !important;
+        min-height: 40px;
+    }
+
+    .nt-header .main-navigation .dropdown-toggle::after {
+        margin-left: 4px;
+    }
+
+    .nt-header .main-navigation .dropdown-menu {
+        min-width: 225px;
+    }
+
+    .nt-header .main-navigation .dropdown-item {
+        font-size: 12px;
+    }
+}
+
+/* ==========================================
+   TABLET MOBILE HEADER
+========================================== */
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+    .nt-header .nt-mobile-main {
+        padding: 10px 25px;
+        min-height: 95px;
+    }
+
+    .nt-mobile-logo img {
+        width: 190px;
+        height: 75px;
+    }
+
+    .nt-mobile-call-icon {
+        width: 47px;
+        height: 47px;
+    }
+
+    .nt-mobile-menu-toggle {
+        width: 50px;
+        height: 50px;
+    }
+
+    .nt-mobile-drawer.offcanvas {
+        width: 400px !important;
+    }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 767px) {
+
+    .nt-header .nt-mobile-main {
+        min-height: 76px;
+        padding: 7px 14px;
+    }
+
+    .nt-mobile-logo img {
+        width: 155px;
+        height: 62px;
+    }
+
+    .nt-mobile-header-actions {
+        gap: 9px;
+    }
+
+    .nt-mobile-drawer.offcanvas {
+        width: min(380px, 94vw) !important;
+    }
+
+    .nt-mobile-drawer .nt-drawer-header {
+        min-height: 80px;
+        padding: 10px 15px;
+    }
+
+    .nt-drawer-logo img {
+        width: 165px;
+        height: 60px;
+    }
+
+    .nt-mobile-drawer .nt-drawer-body {
+        padding: 14px;
+    }
+
+    .nt-drawer-welcome {
+        padding: 20px 15px;
+    }
+
+    .nt-drawer-welcome h3 {
+        font-size: 22px;
+    }
+
+    .nt-drawer-menu-link {
+        min-height: 59px;
+        gap: 11px;
+    }
+
+    .nt-drawer-menu-icon {
+        width: 39px;
+        height: 39px;
+        font-size: 16px;
+    }
+
+    .nt-drawer-menu-title {
+        font-size: 13px;
+    }
+
+    .nt-drawer-footer {
+        gap: 9px;
+        padding-left: 13px;
+        padding-right: 13px;
+    }
+}
+
+/* ==========================================
+   SMALL MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 380px) {
+
+    .nt-header .nt-mobile-topbar {
+        gap: 11px;
+        padding: 7px 8px;
+    }
+
+    .nt-header .nt-mobile-topbar a {
+        font-size: 11px;
+        gap: 5px;
+    }
+
+    .nt-header .nt-mobile-main {
+        padding: 7px 11px;
+        gap: 10px;
+    }
+
+    .nt-mobile-logo img {
+        width: 140px;
+        height: 57px;
+    }
+
+    .nt-mobile-header-actions {
+        gap: 7px;
+    }
+
+    .nt-mobile-call-icon {
+        width: 39px;
+        height: 39px;
+        font-size: 16px;
+        border-radius: 10px;
+    }
+
+    .nt-mobile-menu-toggle {
+        width: 42px;
+        height: 42px;
+        border-radius: 10px;
+    }
+
+    .nt-mobile-drawer .nt-drawer-body {
+        padding: 12px;
+    }
+
+    .nt-drawer-welcome {
+        padding: 18px 13px;
+    }
+
+    .nt-drawer-welcome-subtitle {
+        font-size: 8px;
+        letter-spacing: 0.4px;
+    }
+
+    .nt-drawer-welcome h3 {
+        font-size: 20px;
+    }
+
+    .nt-drawer-welcome p {
+        font-size: 10px;
+    }
+
+    .nt-drawer-menu-link {
+        gap: 9px;
+        min-height: 55px;
+        padding: 8px;
+    }
+
+    .nt-drawer-menu-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 15px;
+    }
+
+    .nt-drawer-menu-title {
+        font-size: 12px;
+    }
+
+    .nt-drawer-submenu {
+        margin-left: 13px;
+        padding-left: 9px;
+    }
+
+    .nt-drawer-submenu-link {
+        font-size: 11px;
+    }
+
+    .nt-drawer-popular-routes {
+        padding: 13px;
+    }
+
+    .nt-drawer-contact {
+        padding: 15px 12px;
+    }
+
+    .nt-drawer-contact strong {
+        font-size: 12px;
+    }
+
+    .nt-drawer-footer a {
+        min-height: 46px;
+        font-size: 12px;
+        gap: 7px;
+    }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+.nt-header a:focus-visible,
+.nt-header button:focus-visible,
+.nt-mobile-drawer a:focus-visible,
+.nt-mobile-drawer button:focus-visible {
+    outline: 2px solid #c58e70;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .nt-header *,
+    .nt-header *::before,
+    .nt-header *::after,
+    .nt-mobile-drawer *,
+    .nt-mobile-drawer *::before,
+    .nt-mobile-drawer *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}

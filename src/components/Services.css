@@ -1,0 +1,752 @@
+/* =========================================
+   Pune Mumbai Cab Service - SERVICES SECTION
+========================================= */
+
+.ysc-services-section {
+    --ysc-brown: #482014;
+    --ysc-orange: #f7941d;
+    --ysc-navy: #092d46;
+    --ysc-gold: #ffb347;
+    --ysc-cream: #fff3e5;
+
+    position: relative;
+    padding: 10px 0;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(247, 148, 29, 0.13),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #fff3e5,
+            #ffffff 50%,
+            #fff7ed
+        ) !important;
+
+    overflow: hidden;
+}
+
+.ysc-services-section * {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.ysc-services-heading {
+    max-width: 850px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.ysc-services-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 9px 18px;
+
+    background: #ffe5c4 !important;
+    color: #914608 !important;
+
+    border: 1px solid #efc18b;
+    border-radius: 30px;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.ysc-services-heading h2 {
+    color: #482014 !important;
+
+    font-size: clamp(30px, 4vw, 44px);
+    font-weight: 800;
+    line-height: 1.3;
+
+    margin: 16px 0;
+}
+
+.ysc-services-heading h2 span {
+    color: #c56508 !important;
+}
+
+.ysc-services-heading p {
+    color: #725345 !important;
+
+    font-size: 15px;
+    line-height: 1.85;
+
+    margin: 18px auto 0;
+}
+
+.ysc-services-heading-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.ysc-services-heading-line span {
+    width: 30px;
+    height: 4px;
+
+    background: #482014;
+    border-radius: 10px;
+}
+
+.ysc-services-heading-line span:nth-child(2) {
+    width: 55px;
+    background: #f7941d;
+}
+
+.ysc-services-heading-line span:nth-child(3) {
+    background: #092d46;
+}
+
+/* =========================================
+   SERVICE CARD COLOR THEMES
+========================================= */
+
+.ysc-service-theme-1 {
+    --service-bg: linear-gradient(
+        145deg,
+        #713d27,
+        #482014
+    );
+
+    --service-text: #ffffff;
+    --service-description: #f5e3d7;
+    --service-accent: #f7941d;
+    --service-icon-bg: #f7941d;
+    --service-icon-color: #482014;
+    --service-brand-bg: rgba(255, 255, 255, 0.09);
+    --service-brand-text: #ffb347;
+}
+
+.ysc-service-theme-2 {
+    --service-bg: linear-gradient(
+        145deg,
+        #ffce8c,
+        #f7941d
+    );
+
+    --service-text: #482014;
+    --service-description: #482014;
+    --service-accent: #482014;
+    --service-icon-bg: #482014;
+    --service-icon-color: #ffb347;
+    --service-brand-bg: rgba(72, 32, 20, 0.09);
+    --service-brand-text: #482014;
+}
+
+.ysc-service-theme-3 {
+    --service-bg: linear-gradient(
+        145deg,
+        #205674,
+        #092d46
+    );
+
+    --service-text: #ffffff;
+    --service-description: #e3edf4;
+    --service-accent: #ffb347;
+    --service-icon-bg: #ffb347;
+    --service-icon-color: #092d46;
+    --service-brand-bg: rgba(255, 255, 255, 0.09);
+    --service-brand-text: #ffb347;
+}
+
+/* =========================================
+   SERVICE CARD
+========================================= */
+
+.ysc-service-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    height: 100%;
+
+    background: var(--service-bg) !important;
+
+    border: 1px solid rgba(72, 32, 20, 0.10);
+    border-bottom: 5px solid var(--service-accent);
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    box-shadow: 0 8px 24px rgba(72, 32, 20, 0.13);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.ysc-service-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 18px 35px rgba(72, 32, 20, 0.22);
+}
+
+/* =========================================
+   SERVICE IMAGE
+========================================= */
+
+.ysc-service-image {
+    position: relative;
+
+    width: 100%;
+    aspect-ratio: 5 / 3;
+
+    background: #ffffff;
+
+    overflow: hidden;
+}
+
+.ysc-service-image img {
+    display: block;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.65s ease;
+}
+
+.ysc-service-card:hover .ysc-service-image img {
+    transform: scale(1.08);
+}
+
+.ysc-service-image-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.72),
+        transparent 55%
+    );
+
+    pointer-events: none;
+}
+
+/* =========================================
+   IMAGE NUMBER AND CATEGORY
+========================================= */
+
+.ysc-service-number {
+    position: absolute;
+    top: 13px;
+    right: 13px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 39px;
+    height: 39px;
+
+    background: #f7941d !important;
+    color: #482014 !important;
+
+    border: 2px solid rgba(255, 255, 255, 0.65);
+    border-radius: 9px;
+
+    font-size: 14px;
+    font-weight: 900;
+
+    z-index: 2;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.ysc-service-category {
+    position: absolute;
+    bottom: 20px;
+    left: 16px;
+
+    max-width: calc(100% - 32px);
+
+    padding: 7px 11px;
+
+    background: rgba(72, 32, 20, 0.9) !important;
+    color: #ffffff !important;
+
+    border-left: 3px solid #f7941d;
+    border-radius: 4px;
+
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+
+    z-index: 2;
+}
+
+/* =========================================
+   SERVICE CONTENT
+========================================= */
+
+.ysc-service-content {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+
+    padding: 38px 22px 20px;
+
+    background: var(--service-bg) !important;
+}
+
+.ysc-service-content::before {
+    content: "";
+
+    position: absolute;
+    top: 25px;
+    right: -45px;
+
+    width: 145px;
+    height: 145px;
+
+    border: 20px solid rgba(255, 255, 255, 0.04);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+/* =========================================
+   FLOATING SERVICE ICON
+========================================= */
+
+.ysc-service-icon {
+    position: absolute;
+    top: -29px;
+    right: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 60px;
+    height: 60px;
+
+    background: var(--service-icon-bg) !important;
+    color: var(--service-icon-color) !important;
+
+    border: 4px solid #ffffff;
+    border-radius: 14px;
+
+    font-size: 25px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.18);
+
+    z-index: 3;
+
+    transition: transform 0.35s ease;
+}
+
+.ysc-service-card:hover .ysc-service-icon {
+    transform: rotate(-8deg);
+}
+
+.ysc-service-content h3 {
+    position: relative;
+
+    color: var(--service-text) !important;
+
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.4;
+
+    margin: 0 0 12px;
+}
+
+.ysc-service-divider {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    margin-bottom: 13px;
+}
+
+.ysc-service-divider span:first-child {
+    width: 38px;
+    height: 3px;
+
+    background: var(--service-accent);
+    border-radius: 5px;
+}
+
+.ysc-service-divider span:last-child {
+    width: 13px;
+    height: 3px;
+
+    background: var(--service-text);
+    border-radius: 5px;
+}
+
+.ysc-service-content p {
+    position: relative;
+
+    flex: 1;
+
+    color: var(--service-description) !important;
+
+    font-size: 13px;
+    line-height: 1.85;
+
+    margin: 0 0 20px;
+}
+
+/* =========================================
+   SERVICE BRAND FOOTER
+========================================= */
+
+.ysc-service-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-top: auto;
+    padding: 10px 12px;
+
+    background: var(--service-brand-bg) !important;
+    color: var(--service-brand-text) !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 7px;
+
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.ysc-service-brand i {
+    color: var(--service-brand-text) !important;
+    font-size: 14px;
+}
+
+/* =========================================
+   BOTTOM CONTACT BANNER
+========================================= */
+
+.ysc-services-bottom {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+    margin-top: 35px;
+    padding: 27px;
+
+    background: linear-gradient(
+        120deg,
+        #482014,
+        #69351f 55%,
+        #482014
+    ) !important;
+
+    border-left: 6px solid #f7941d;
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px rgba(72, 32, 20, 0.16);
+
+    overflow: hidden;
+}
+
+.ysc-services-bottom-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 70px;
+
+    width: 70px;
+    height: 70px;
+
+    background: #f7941d !important;
+    color: #482014 !important;
+
+    border-radius: 15px;
+
+    font-size: 31px;
+}
+
+.ysc-services-bottom-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.ysc-services-bottom-content > span {
+    color: #ffb347 !important;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.ysc-services-bottom-content h3 {
+    color: #ffffff !important;
+
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.4;
+
+    margin: 7px 0;
+}
+
+.ysc-services-bottom-content p {
+    color: #f5dfd0 !important;
+
+    font-size: 13px;
+    line-height: 1.75;
+
+    margin: 0;
+}
+
+.ysc-services-bottom-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+
+    flex-shrink: 0;
+}
+
+.ysc-services-call,
+.ysc-services-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    min-height: 45px;
+    padding: 12px 19px;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    text-decoration: none !important;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.ysc-services-call {
+    background: #f7941d !important;
+    color: #482014 !important;
+}
+
+.ysc-services-whatsapp {
+    background: #ffffff !important;
+    color: #482014 !important;
+}
+
+.ysc-services-whatsapp i {
+    color: #168346 !important;
+    font-size: 19px;
+}
+
+.ysc-services-call:hover,
+.ysc-services-whatsapp:hover {
+    background: #092d46 !important;
+    color: #ffffff !important;
+
+    transform: translateY(-2px);
+}
+
+.ysc-services-whatsapp:hover i {
+    color: #ffb347 !important;
+}
+
+.ysc-services-bottom-actions a:focus-visible {
+    outline: 3px solid #ffb347;
+    outline-offset: 3px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1199px) {
+
+    .ysc-service-content {
+        padding: 37px 17px 17px;
+    }
+
+    .ysc-service-content h3 {
+        font-size: 20px;
+    }
+
+    .ysc-service-content p {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 991px) {
+
+    .ysc-services-section {
+        padding: 40px 0;
+    }
+
+    .ysc-services-bottom {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .ysc-services-bottom-actions {
+        flex-direction: row;
+
+        width: 100%;
+        padding-left: 86px;
+    }
+
+    .ysc-services-bottom-actions a {
+        flex: 1;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .ysc-services-section {
+        padding: 28px 0;
+    }
+
+    .ysc-services-heading {
+        margin-bottom: 25px;
+    }
+
+    .ysc-services-eyebrow {
+        padding: 8px 12px;
+
+        font-size: 9px;
+        letter-spacing: 0.6px;
+    }
+
+    .ysc-services-heading h2 {
+        font-size: 29px;
+        margin: 13px 0;
+    }
+
+    .ysc-services-heading p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .ysc-service-card {
+        border-radius: 12px;
+    }
+
+    .ysc-service-card:hover {
+        transform: none;
+    }
+
+    .ysc-service-image {
+        aspect-ratio: 5 / 3;
+    }
+
+    .ysc-service-content {
+        padding: 35px 17px 17px;
+    }
+
+    .ysc-service-content h3 {
+        font-size: 21px;
+    }
+
+    .ysc-service-content p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .ysc-service-icon {
+        top: -25px;
+        right: 16px;
+
+        width: 53px;
+        height: 53px;
+
+        font-size: 22px;
+
+        border-width: 3px;
+        border-radius: 11px;
+    }
+
+    .ysc-service-number {
+        width: 34px;
+        height: 34px;
+
+        font-size: 12px;
+    }
+
+    .ysc-services-bottom {
+        margin-top: 25px;
+        padding: 18px 14px;
+
+        gap: 12px;
+    }
+
+    .ysc-services-bottom-icon {
+        flex-basis: 45px;
+
+        width: 45px;
+        height: 45px;
+
+        font-size: 21px;
+        border-radius: 10px;
+    }
+
+    .ysc-services-bottom-content > span {
+        font-size: 8px;
+        letter-spacing: 0.5px;
+    }
+
+    .ysc-services-bottom-content h3 {
+        font-size: 18px;
+    }
+
+    .ysc-services-bottom-content p {
+        font-size: 11px;
+    }
+
+    .ysc-services-bottom-actions {
+        flex-direction: column;
+
+        padding-left: 0;
+        width: 100%;
+    }
+
+    .ysc-services-bottom-actions a {
+        width: 100%;
+        font-size: 13px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ysc-services-section * {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .ysc-service-card:hover,
+    .ysc-service-card:hover img,
+    .ysc-service-card:hover .ysc-service-icon {
+        transform: none !important;
+    }
+}

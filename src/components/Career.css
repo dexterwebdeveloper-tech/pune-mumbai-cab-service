@@ -1,0 +1,1735 @@
+.pmc-career-page {
+  --pmc-black: #171717;
+  --pmc-dark: #0d0d0d;
+  --pmc-charcoal: #292524;
+  --pmc-rose: #c58e70;
+  --pmc-copper: #a66b4b;
+  --pmc-champagne: #e8c3aa;
+  --pmc-beige: #f3e4d9;
+  --pmc-background: #f7f0eb;
+  --pmc-border: #d8b49d;
+  --pmc-text: #42332b;
+  --pmc-white: #ffffff;
+
+  --pmc-dark-gradient: linear-gradient(
+    135deg,
+    #0d0d0d,
+    #171717,
+    #332a25
+  );
+
+  --pmc-rose-gradient: linear-gradient(
+    135deg,
+    #c58e70,
+    #e8c3aa
+  );
+
+  --pmc-light-gradient: linear-gradient(
+    135deg,
+    #e8c3aa,
+    #f3e4d9
+  );
+
+  width: 100%;
+  background: var(--pmc-background);
+  color: var(--pmc-text);
+  font-family: inherit;
+}
+
+.pmc-career-page *,
+.pmc-career-page *::before,
+.pmc-career-page *::after {
+  box-sizing: border-box;
+}
+
+.pmc-career-page button,
+.pmc-career-page input,
+.pmc-career-page select,
+.pmc-career-page textarea {
+  font-family: inherit;
+}
+
+.pmc-career-page button {
+  cursor: pointer;
+}
+
+.pmc-career-page a {
+  text-decoration: none;
+}
+
+.pmc-career-container {
+  width: 100%;
+  max-width: 1320px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+/* Hero Section */
+
+.pmc-career-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 65px 0;
+  background: var(--pmc-dark-gradient);
+  border-bottom: 5px solid var(--pmc-rose);
+}
+
+.pmc-career-hero::before {
+  content: "";
+  position: absolute;
+  top: -250px;
+  right: -180px;
+  width: 700px;
+  height: 700px;
+  border: 70px solid rgba(197, 142, 112, 0.08);
+  border-radius: 50%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.pmc-career-hero::after {
+  content: "";
+  position: absolute;
+  bottom: -220px;
+  left: -170px;
+  width: 450px;
+  height: 450px;
+  border: 50px solid rgba(232, 195, 170, 0.05);
+  border-radius: 50%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.pmc-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 45px;
+}
+
+.pmc-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  margin-bottom: 20px;
+  background: rgba(197, 142, 112, 0.12);
+  color: var(--pmc-champagne);
+  border: 1px solid var(--pmc-copper);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.pmc-eyebrow i {
+  color: var(--pmc-rose);
+  font-size: 16px;
+}
+
+.pmc-hero-content h1 {
+  color: var(--pmc-white);
+  font-size: clamp(35px, 4.3vw, 58px);
+  font-weight: 900;
+  line-height: 1.25;
+  margin: 0 0 20px;
+}
+
+.pmc-hero-content h1 span {
+  display: block;
+  color: var(--pmc-champagne);
+}
+
+.pmc-hero-content > p {
+  max-width: 750px;
+  color: var(--pmc-beige);
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 0 0 22px;
+}
+
+.pmc-hero-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 25px;
+}
+
+.pmc-hero-features span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 13px;
+  background: var(--pmc-rose-gradient);
+  color: var(--pmc-black);
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 5px;
+}
+
+.pmc-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.pmc-primary-btn,
+.pmc-secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 22px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 800;
+  transition: all 0.3s ease;
+}
+
+.pmc-primary-btn {
+  background: var(--pmc-rose-gradient);
+  color: var(--pmc-black);
+  border: 1px solid var(--pmc-rose);
+}
+
+.pmc-secondary-btn {
+  background: transparent;
+  color: var(--pmc-champagne);
+  border: 1px solid var(--pmc-rose);
+}
+
+.pmc-primary-btn:hover,
+.pmc-secondary-btn:hover {
+  background: var(--pmc-champagne);
+  color: var(--pmc-black);
+  transform: translateY(-3px);
+}
+
+/* Hero Brand Panel */
+
+.pmc-hero-brand {
+  position: relative;
+  padding: 25px;
+  background: var(--pmc-light-gradient);
+  border: 1px solid var(--pmc-copper);
+  border-top: 5px solid var(--pmc-copper);
+  border-bottom: 5px solid var(--pmc-copper);
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.pmc-logo-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 180px;
+  padding: 18px;
+  background: var(--pmc-white);
+  border-radius: 9px;
+}
+
+.pmc-logo-box img {
+  display: block;
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  max-height: 210px;
+  object-fit: contain;
+}
+
+.pmc-brand-line {
+  width: 80px;
+  height: 4px;
+  background: var(--pmc-copper);
+  margin: 20px auto;
+  border-radius: 5px;
+}
+
+.pmc-hero-brand > span {
+  display: block;
+  color: #865137;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.pmc-hero-brand h3 {
+  color: var(--pmc-black);
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+
+.pmc-hero-brand p {
+  color: var(--pmc-text);
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Career Opportunities */
+
+.pmc-openings-section {
+  padding: 55px 0;
+  scroll-margin-top: 100px;
+}
+
+.pmc-section-heading {
+  max-width: 850px;
+  text-align: center;
+  margin: 0 auto 35px;
+}
+
+.pmc-section-heading > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #865137;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  margin-bottom: 12px;
+}
+
+.pmc-section-heading h2 {
+  color: var(--pmc-black);
+  font-size: 35px;
+  font-weight: 800;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.pmc-section-heading h2 strong {
+  color: #865137;
+}
+
+.pmc-heading-line {
+  width: 85px;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    #a66b4b,
+    #e8c3aa
+  );
+  border-radius: 5px;
+  margin: 17px auto;
+}
+
+.pmc-section-heading p {
+  color: var(--pmc-text);
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* Career Cards */
+
+.pmc-jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 22px;
+}
+
+.pmc-job-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  height: 100%;
+  padding: 25px;
+  overflow: hidden;
+  border: 1px solid var(--pmc-copper);
+  border-bottom: 5px solid var(--pmc-rose);
+  border-radius: 12px;
+  background: var(--pmc-dark-gradient);
+  box-shadow: 0 5px 15px rgba(166, 107, 75, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pmc-job-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 90px;
+  height: 90px;
+  background: var(--pmc-rose-gradient);
+  clip-path: polygon(0 0, 100% 0, 100% 100%);
+  z-index: -1;
+  opacity: 0.85;
+}
+
+.pmc-job-card::after {
+  content: "";
+  position: absolute;
+  bottom: -90px;
+  right: -90px;
+  width: 200px;
+  height: 200px;
+  border: 25px solid rgba(197, 142, 112, 0.09);
+  border-radius: 50%;
+  z-index: -1;
+}
+
+.pmc-job-style-1 {
+  background: var(--pmc-rose-gradient);
+  border-bottom-color: var(--pmc-black);
+}
+
+.pmc-job-style-2 {
+  background: var(--pmc-light-gradient);
+  border-bottom-color: var(--pmc-copper);
+}
+
+.pmc-job-style-1::before,
+.pmc-job-style-2::before {
+  background: var(--pmc-dark-gradient);
+}
+
+.pmc-job-style-1::after,
+.pmc-job-style-2::after {
+  border-color: rgba(23, 23, 23, 0.06);
+}
+
+.pmc-job-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(166, 107, 75, 0.22);
+}
+
+.pmc-job-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.pmc-job-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 65px;
+  background: var(--pmc-rose-gradient);
+  color: var(--pmc-black);
+  border: 1px solid var(--pmc-champagne);
+  border-radius: 12px;
+  font-size: 28px;
+}
+
+.pmc-job-number {
+  color: var(--pmc-champagne);
+  font-size: 38px;
+  font-weight: 900;
+  line-height: 1;
+  margin-right: 15px;
+  opacity: 0.7;
+}
+
+.pmc-job-category {
+  display: block;
+  color: var(--pmc-rose);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 9px;
+}
+
+.pmc-job-card h3 {
+  color: var(--pmc-champagne);
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.45;
+  margin: 0 0 12px;
+}
+
+.pmc-job-line {
+  width: 55px;
+  height: 3px;
+  background: var(--pmc-rose);
+  border-radius: 5px;
+  margin-bottom: 15px;
+  transition: width 0.3s ease;
+}
+
+.pmc-job-card:hover .pmc-job-line {
+  width: 85px;
+}
+
+.pmc-job-card p {
+  flex: 1;
+  color: var(--pmc-beige);
+  font-size: 14px;
+  line-height: 1.85;
+  margin: 0 0 22px;
+}
+
+.pmc-job-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 10px;
+  padding: 13px 17px;
+  background: var(--pmc-rose-gradient);
+  color: var(--pmc-black);
+  border: 1px solid var(--pmc-rose);
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 800;
+  transition: all 0.3s ease;
+}
+
+.pmc-job-btn i {
+  transition: transform 0.3s ease;
+}
+
+.pmc-job-btn:hover i {
+  transform: translateX(4px);
+}
+
+.pmc-job-style-1 .pmc-job-icon,
+.pmc-job-style-2 .pmc-job-icon {
+  background: var(--pmc-dark-gradient);
+  color: var(--pmc-champagne);
+  border-color: var(--pmc-black);
+}
+
+.pmc-job-style-1 .pmc-job-number,
+.pmc-job-style-2 .pmc-job-number {
+  color: var(--pmc-black);
+}
+
+.pmc-job-style-1 .pmc-job-category,
+.pmc-job-style-2 .pmc-job-category {
+  color: var(--pmc-text);
+}
+
+.pmc-job-style-1 h3,
+.pmc-job-style-2 h3 {
+  color: var(--pmc-black);
+}
+
+.pmc-job-style-1 p,
+.pmc-job-style-2 p {
+  color: var(--pmc-text);
+}
+
+.pmc-job-style-1 .pmc-job-line,
+.pmc-job-style-2 .pmc-job-line {
+  background: var(--pmc-black);
+}
+
+.pmc-job-style-1 .pmc-job-btn,
+.pmc-job-style-2 .pmc-job-btn {
+  background: var(--pmc-dark-gradient);
+  color: var(--pmc-champagne);
+  border-color: var(--pmc-black);
+}
+
+.pmc-job-style-1 .pmc-job-btn:hover,
+.pmc-job-style-2 .pmc-job-btn:hover {
+  background: #49362c;
+}
+
+.pmc-job-style-0 .pmc-job-btn:hover {
+  background: var(--pmc-champagne);
+}
+
+/* Career Notice */
+
+.pmc-openings-note {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px 18px;
+  margin-top: 25px;
+  background: var(--pmc-light-gradient);
+  border: 1px solid var(--pmc-border);
+  border-left: 5px solid var(--pmc-copper);
+  border-radius: 8px;
+}
+
+.pmc-openings-note i {
+  color: #865137;
+  font-size: 21px;
+  flex-shrink: 0;
+}
+
+.pmc-openings-note p {
+  color: var(--pmc-text);
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Application Section */
+
+.pmc-application-section {
+  padding: 50px 0;
+  background: var(--pmc-beige);
+  border-top: 1px solid var(--pmc-border);
+  border-bottom: 1px solid var(--pmc-border);
+  scroll-margin-top: 100px;
+}
+
+.pmc-application-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.2fr);
+  align-items: start;
+  gap: 28px;
+}
+
+/* Career Information */
+
+.pmc-career-info {
+  min-width: 0;
+  padding: 25px;
+  background: var(--pmc-dark-gradient);
+  border: 1px solid var(--pmc-copper);
+  border-top: 5px solid var(--pmc-rose);
+  border-radius: 13px;
+}
+
+.pmc-info-label {
+  display: block;
+  color: var(--pmc-rose);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.pmc-career-info h2 {
+  color: var(--pmc-white);
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.4;
+  margin: 0 0 17px;
+}
+
+.pmc-career-info h2 span {
+  display: block;
+  color: var(--pmc-champagne);
+}
+
+.pmc-info-description {
+  color: var(--pmc-beige);
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0 0 25px;
+}
+
+/* Benefits */
+
+.pmc-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.pmc-benefit {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 16px;
+  background: var(--pmc-rose-gradient);
+  border: 1px solid var(--pmc-copper);
+  border-left: 4px solid var(--pmc-copper);
+  border-radius: 8px;
+}
+
+.pmc-benefit:nth-child(even) {
+  background: var(--pmc-light-gradient);
+}
+
+.pmc-benefit-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  background: var(--pmc-black);
+  color: var(--pmc-champagne);
+  border-radius: 8px;
+  font-size: 19px;
+}
+
+.pmc-benefit-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.pmc-benefit h4 {
+  color: var(--pmc-black);
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.4;
+  margin: 0 0 6px;
+}
+
+.pmc-benefit p {
+  color: var(--pmc-text);
+  font-size: 13px;
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* Contact Information */
+
+.pmc-contact-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 0;
+  margin-bottom: 15px;
+  color: var(--pmc-champagne);
+  border-top: 1px solid rgba(197, 142, 112, 0.3);
+  border-bottom: 1px solid rgba(197, 142, 112, 0.3);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.pmc-contact-heading i {
+  color: var(--pmc-rose);
+}
+
+.pmc-contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pmc-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px;
+  background: rgba(197, 142, 112, 0.08);
+  border: 1px solid rgba(197, 142, 112, 0.35);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.pmc-contact-item:hover {
+  background: rgba(197, 142, 112, 0.18);
+  border-color: var(--pmc-rose);
+}
+
+.pmc-contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  background: var(--pmc-rose-gradient);
+  color: var(--pmc-black);
+  border-radius: 7px;
+  font-size: 18px;
+}
+
+.pmc-contact-item > div:last-child {
+  flex: 1;
+  min-width: 0;
+}
+
+.pmc-contact-item span {
+  display: block;
+  color: var(--pmc-rose);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  margin-bottom: 5px;
+}
+
+.pmc-contact-item strong {
+  display: block;
+  color: var(--pmc-white);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* Office Address */
+
+.pmc-office-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 18px;
+  margin-top: 18px;
+  background: var(--pmc-light-gradient);
+  border: 1px solid var(--pmc-copper);
+  border-left: 5px solid var(--pmc-copper);
+  border-radius: 9px;
+}
+
+.pmc-office-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  background: var(--pmc-black);
+  color: var(--pmc-champagne);
+  border-radius: 8px;
+  font-size: 22px;
+}
+
+.pmc-office-card > div:last-child {
+  flex: 1;
+  min-width: 0;
+}
+
+.pmc-office-card span {
+  display: block;
+  color: #865137;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+  margin-bottom: 9px;
+}
+
+.pmc-office-card address {
+  color: var(--pmc-text);
+  font-size: 13px;
+  font-style: normal;
+  line-height: 1.9;
+  margin: 0 0 12px;
+}
+
+.pmc-office-card address strong {
+  display: block;
+  color: var(--pmc-black);
+  font-size: 15px;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.pmc-map-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  background: var(--pmc-black);
+  color: var(--pmc-champagne);
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.pmc-map-link:hover {
+  background: var(--pmc-charcoal);
+  color: var(--pmc-white);
+}
+
+/* Career Application Form */
+
+.pmc-form-panel {
+  min-width: 0;
+  background: var(--pmc-background);
+  border: 1px solid var(--pmc-copper);
+  border-top: 5px solid var(--pmc-copper);
+  border-radius: 13px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(166, 107, 75, 0.13);
+}
+
+.pmc-form-heading {
+  padding: 28px;
+  background: var(--pmc-rose-gradient);
+  border-bottom: 1px solid var(--pmc-copper);
+}
+
+.pmc-form-heading-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background: var(--pmc-dark-gradient);
+  color: var(--pmc-champagne);
+  border-radius: 12px;
+  font-size: 26px;
+  margin-bottom: 16px;
+}
+
+.pmc-form-heading > span {
+  display: block;
+  color: var(--pmc-text);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.pmc-form-heading h2 {
+  color: var(--pmc-black);
+  font-size: 30px;
+  font-weight: 900;
+  line-height: 1.4;
+  margin: 0 0 10px;
+}
+
+.pmc-form-heading p {
+  color: var(--pmc-text);
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.pmc-career-form {
+  padding: 25px;
+}
+
+.pmc-form-section-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 16px;
+  margin-bottom: 20px;
+  background: var(--pmc-dark-gradient);
+  color: var(--pmc-champagne);
+  border-left: 4px solid var(--pmc-rose);
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.pmc-form-section-label i {
+  color: var(--pmc-rose);
+}
+
+.pmc-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 15px;
+  margin-bottom: 25px;
+}
+
+.pmc-field {
+  min-width: 0;
+}
+
+.pmc-full-width {
+  grid-column: 1 / -1;
+}
+
+.pmc-field label {
+  display: block;
+  color: var(--pmc-black);
+  font-size: 13px;
+  font-weight: 800;
+  margin-bottom: 9px;
+}
+
+.pmc-field input,
+.pmc-field select,
+.pmc-field textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 50px;
+  padding: 12px 13px;
+  background: var(--pmc-white);
+  color: var(--pmc-black);
+  border: 1px solid var(--pmc-border);
+  border-radius: 7px;
+  font-size: 14px;
+  line-height: 1.5;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+.pmc-field input::placeholder,
+.pmc-field textarea::placeholder {
+  color: #86766d;
+  font-size: 13px;
+}
+
+.pmc-field select {
+  padding-right: 28px;
+  cursor: pointer;
+}
+
+.pmc-field textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.pmc-field input:focus,
+.pmc-field select:focus,
+.pmc-field textarea:focus {
+  border-color: var(--pmc-copper);
+  box-shadow: 0 0 0 3px rgba(197, 142, 112, 0.16);
+}
+
+.pmc-phone-field {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+}
+
+.pmc-phone-field > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  padding: 0 10px;
+  background: var(--pmc-dark-gradient);
+  color: var(--pmc-champagne);
+  border: 1px solid var(--pmc-black);
+  border-radius: 7px 0 0 7px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.pmc-phone-field input {
+  flex: 1;
+  border-radius: 0 7px 7px 0;
+}
+
+.pmc-character-count {
+  display: block;
+  margin-top: 6px;
+  color: #78675d;
+  font-size: 11px;
+  text-align: right;
+}
+
+/* Consent Checkbox */
+
+.pmc-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px;
+  margin-bottom: 20px;
+  background: var(--pmc-beige);
+  border: 1px solid var(--pmc-border);
+  border-radius: 7px;
+}
+
+.pmc-consent input {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  margin: 3px 0 0;
+  accent-color: var(--pmc-copper);
+  cursor: pointer;
+}
+
+.pmc-consent label {
+  color: var(--pmc-text);
+  font-size: 12px;
+  line-height: 1.8;
+  cursor: pointer;
+}
+
+/* Validation Error */
+
+.pmc-error-message {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px;
+  margin-bottom: 15px;
+  background: #fff0ef;
+  color: #a52b24;
+  border: 1px solid #e6aaa5;
+  border-left: 4px solid #a52b24;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* WhatsApp Submit Button */
+
+.pmc-submit-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 12px;
+  padding: 17px 20px;
+  background: var(--pmc-dark-gradient);
+  color: var(--pmc-champagne);
+  border: 1px solid var(--pmc-copper);
+  border-bottom: 4px solid var(--pmc-rose);
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 800;
+  transition: all 0.3s ease;
+}
+
+.pmc-submit-btn > i:first-child {
+  color: #45d483;
+  font-size: 25px;
+}
+
+.pmc-submit-btn > i:last-child {
+  color: var(--pmc-rose);
+  font-size: 17px;
+  transition: transform 0.3s ease;
+}
+
+.pmc-submit-btn:hover {
+  background: #332a25;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(166, 107, 75, 0.2);
+}
+
+.pmc-submit-btn:hover > i:last-child {
+  transform: translateX(4px);
+}
+
+.pmc-form-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: #78675d;
+  font-size: 12px;
+  line-height: 1.8;
+  margin: 14px 0 20px;
+}
+
+.pmc-form-note i {
+  color: var(--pmc-copper);
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+.pmc-form-email {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 15px 10px;
+  background: var(--pmc-light-gradient);
+  border: 1px solid var(--pmc-border);
+  border-radius: 7px;
+  color: var(--pmc-text);
+  font-size: 12px;
+  text-align: center;
+}
+
+.pmc-form-email i {
+  color: #865137;
+}
+
+.pmc-form-email a {
+  color: var(--pmc-black);
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Footer CTA */
+
+.pmc-career-footer {
+  padding: 40px 0;
+  background: var(--pmc-dark-gradient);
+  border-top: 5px solid var(--pmc-rose);
+}
+
+.pmc-footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.pmc-footer-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 85px;
+  height: 85px;
+  flex-shrink: 0;
+  background: var(--pmc-rose-gradient);
+  color: var(--pmc-black);
+  border-radius: 14px;
+  font-size: 38px;
+}
+
+.pmc-footer-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.pmc-footer-content > span {
+  display: block;
+  color: var(--pmc-rose);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.pmc-footer-content h2 {
+  color: var(--pmc-champagne);
+  font-size: 29px;
+  font-weight: 800;
+  line-height: 1.4;
+  margin: 0 0 10px;
+}
+
+.pmc-footer-content p {
+  color: var(--pmc-beige);
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.pmc-footer-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.pmc-footer-actions a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 160px;
+  padding: 13px 20px;
+  background: var(--pmc-rose-gradient);
+  color: var(--pmc-black);
+  border: 1px solid var(--pmc-rose);
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 800;
+  transition: all 0.3s ease;
+}
+
+.pmc-footer-actions a:last-child {
+  background: transparent;
+  color: var(--pmc-champagne);
+}
+
+.pmc-footer-actions a:hover {
+  background: var(--pmc-champagne);
+  color: var(--pmc-black);
+}
+
+.pmc-career-page button:focus-visible,
+.pmc-career-page a:focus-visible,
+.pmc-career-page input[type="checkbox"]:focus-visible {
+  outline: 3px solid var(--pmc-copper);
+  outline-offset: 3px;
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 991px) {
+  .pmc-career-container {
+    padding: 0 16px;
+  }
+
+  .pmc-career-hero {
+    padding: 45px 0;
+  }
+
+  .pmc-hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .pmc-hero-content {
+    text-align: center;
+  }
+
+  .pmc-hero-content > p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .pmc-hero-features,
+  .pmc-hero-actions {
+    justify-content: center;
+  }
+
+  .pmc-hero-brand {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .pmc-jobs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+  }
+
+  .pmc-job-card {
+    padding: 20px;
+  }
+
+  .pmc-section-heading h2 {
+    font-size: 30px;
+  }
+
+  .pmc-application-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+  }
+
+  .pmc-form-panel {
+    order: -1;
+  }
+
+  .pmc-footer-inner {
+    flex-wrap: wrap;
+  }
+
+  .pmc-footer-actions {
+    flex-direction: row;
+    width: 100%;
+  }
+
+  .pmc-footer-actions a {
+    flex: 1;
+  }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 767px) {
+  .pmc-career-container {
+    padding: 0 10px;
+  }
+
+  .pmc-career-hero {
+    padding: 30px 0;
+  }
+
+  .pmc-eyebrow {
+    padding: 8px 10px;
+    font-size: 10px;
+    letter-spacing: 0.5px;
+  }
+
+  .pmc-hero-content h1 {
+    font-size: 33px;
+    line-height: 1.3;
+  }
+
+  .pmc-hero-content > p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .pmc-hero-features {
+    gap: 7px;
+  }
+
+  .pmc-hero-features span {
+    padding: 9px 10px;
+    font-size: 10px;
+  }
+
+  .pmc-hero-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .pmc-primary-btn,
+  .pmc-secondary-btn {
+    width: 100%;
+    padding: 13px 15px;
+    font-size: 13px;
+  }
+
+  .pmc-hero-brand {
+    padding: 17px;
+    border-radius: 10px;
+  }
+
+  .pmc-logo-box {
+    min-height: 145px;
+    padding: 12px;
+  }
+
+  .pmc-logo-box img {
+    max-width: 210px;
+    max-height: 165px;
+  }
+
+  .pmc-hero-brand h3 {
+    font-size: 21px;
+  }
+
+  .pmc-openings-section {
+    padding: 30px 0;
+  }
+
+  .pmc-section-heading {
+    margin-bottom: 22px;
+  }
+
+  .pmc-section-heading > span {
+    font-size: 10px;
+    letter-spacing: 0.5px;
+  }
+
+  .pmc-section-heading h2 {
+    font-size: 25px;
+  }
+
+  .pmc-section-heading p {
+    font-size: 13px;
+  }
+
+  .pmc-jobs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .pmc-job-card {
+    padding: 14px 11px;
+    border-radius: 9px;
+    border-bottom-width: 4px;
+  }
+
+  .pmc-job-card::before {
+    width: 55px;
+    height: 55px;
+  }
+
+  .pmc-job-top {
+    margin-bottom: 14px;
+  }
+
+  .pmc-job-icon {
+    width: 43px;
+    height: 43px;
+    font-size: 20px;
+    border-radius: 7px;
+  }
+
+  .pmc-job-number {
+    font-size: 25px;
+    margin-right: 6px;
+  }
+
+  .pmc-job-category {
+    font-size: 8px;
+    letter-spacing: 0.3px;
+    line-height: 1.5;
+    margin-bottom: 7px;
+  }
+
+  .pmc-job-card h3 {
+    font-size: 16px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+  }
+
+  .pmc-job-line {
+    width: 35px;
+    margin-bottom: 10px;
+  }
+
+  .pmc-job-card p {
+    font-size: 12px;
+    line-height: 1.75;
+    margin-bottom: 15px;
+  }
+
+  .pmc-job-btn {
+    padding: 11px 8px;
+    gap: 5px;
+    font-size: 11px;
+    border-radius: 5px;
+  }
+
+  .pmc-openings-note {
+    align-items: flex-start;
+    padding: 12px;
+    margin-top: 18px;
+  }
+
+  .pmc-openings-note i {
+    font-size: 17px;
+    margin-top: 3px;
+  }
+
+  .pmc-openings-note p {
+    font-size: 12px;
+  }
+
+  .pmc-application-section {
+    padding: 25px 0;
+  }
+
+  .pmc-application-grid {
+    gap: 20px;
+  }
+
+  .pmc-career-info {
+    padding: 17px 12px;
+    border-radius: 9px;
+  }
+
+  .pmc-info-label {
+    font-size: 10px;
+  }
+
+  .pmc-career-info h2 {
+    font-size: 25px;
+  }
+
+  .pmc-info-description {
+    font-size: 13px;
+  }
+
+  .pmc-benefit {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .pmc-benefit-icon {
+    width: 38px;
+    height: 38px;
+    font-size: 16px;
+  }
+
+  .pmc-benefit h4 {
+    font-size: 15px;
+  }
+
+  .pmc-benefit p {
+    font-size: 12px;
+  }
+
+  .pmc-contact-heading {
+    font-size: 16px;
+  }
+
+  .pmc-contact-item {
+    padding: 11px;
+    gap: 10px;
+  }
+
+  .pmc-contact-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+  }
+
+  .pmc-contact-item strong {
+    font-size: 12px;
+  }
+
+  .pmc-office-card {
+    padding: 13px 10px;
+    gap: 10px;
+  }
+
+  .pmc-office-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+  }
+
+  .pmc-office-card address {
+    font-size: 12px;
+  }
+
+  .pmc-office-card address strong {
+    font-size: 14px;
+  }
+
+  .pmc-form-panel {
+    border-radius: 9px;
+  }
+
+  .pmc-form-heading {
+    padding: 20px 15px;
+  }
+
+  .pmc-form-heading-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 21px;
+    border-radius: 8px;
+  }
+
+  .pmc-form-heading > span {
+    font-size: 10px;
+    letter-spacing: 0.5px;
+  }
+
+  .pmc-form-heading h2 {
+    font-size: 25px;
+  }
+
+  .pmc-form-heading p {
+    font-size: 13px;
+  }
+
+  .pmc-career-form {
+    padding: 15px 12px;
+  }
+
+  .pmc-form-section-label {
+    padding: 12px;
+    font-size: 13px;
+    margin-bottom: 16px;
+  }
+
+  .pmc-form-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+
+  .pmc-field label {
+    font-size: 13px;
+    margin-bottom: 7px;
+  }
+
+  .pmc-field input,
+  .pmc-field select,
+  .pmc-field textarea {
+    min-height: 48px;
+    font-size: 16px;
+    padding: 11px;
+  }
+
+  .pmc-consent {
+    padding: 12px 10px;
+  }
+
+  .pmc-consent label {
+    font-size: 11px;
+  }
+
+  .pmc-submit-btn {
+    padding: 15px 11px;
+    font-size: 13px;
+    gap: 8px;
+  }
+
+  .pmc-submit-btn > i:first-child {
+    font-size: 22px;
+  }
+
+  .pmc-submit-btn > i:last-child {
+    font-size: 14px;
+  }
+
+  .pmc-form-note {
+    font-size: 11px;
+  }
+
+  .pmc-form-email {
+    font-size: 11px;
+  }
+
+  .pmc-career-footer {
+    padding: 25px 0;
+  }
+
+  .pmc-footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .pmc-footer-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 28px;
+    border-radius: 10px;
+  }
+
+  .pmc-footer-content h2 {
+    font-size: 24px;
+  }
+
+  .pmc-footer-content p {
+    font-size: 13px;
+  }
+
+  .pmc-footer-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .pmc-footer-actions a {
+    min-width: 0;
+    padding: 13px 10px;
+    font-size: 13px;
+  }
+}
+
+/* Small Mobile Responsive */
+
+@media (max-width: 380px) {
+  .pmc-hero-content h1 {
+    font-size: 28px;
+  }
+
+  .pmc-jobs-grid {
+    gap: 8px;
+  }
+
+  .pmc-job-card {
+    padding: 12px 9px;
+  }
+
+  .pmc-job-card h3 {
+    font-size: 14px;
+  }
+
+  .pmc-job-card p {
+    font-size: 11px;
+  }
+
+  .pmc-job-btn {
+    font-size: 10px;
+  }
+
+  .pmc-job-category {
+    font-size: 7px;
+  }
+
+  .pmc-submit-btn {
+    font-size: 12px;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .pmc-career-page *,
+  .pmc-career-page *::before,
+  .pmc-career-page *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .pmc-job-card:hover,
+  .pmc-primary-btn:hover,
+  .pmc-secondary-btn:hover,
+  .pmc-submit-btn:hover {
+    transform: none;
+  }
+}

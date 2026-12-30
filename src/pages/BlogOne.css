@@ -1,0 +1,628 @@
+.pmcs-service-blog {
+  --pmcs-black: #171717;
+  --pmcs-dark: #0d0d0d;
+  --pmcs-brown: #292524;
+  --pmcs-rose: #c58e70;
+  --pmcs-copper: #a66b4b;
+  --pmcs-champagne: #e8c3aa;
+  --pmcs-cream: #f7f0eb;
+
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  padding: 85px 0;
+  background: linear-gradient(
+    135deg,
+    #f7f0eb,
+    #f3e4d9,
+    #f7f0eb
+  );
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.pmcs-service-blog,
+.pmcs-service-blog * {
+  box-sizing: border-box;
+}
+
+.pmcs-service-blog > .container {
+  position: relative;
+  z-index: 2;
+  min-width: 0;
+}
+
+.pmcs-service-blog .blog-one__shape-1,
+.pmcs-service-blog .blog-one__shape-2 {
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+/* Section Title */
+
+.pmcs-service-blog .section-title {
+  margin-bottom: 40px;
+}
+
+.pmcs-service-blog .section-title__tagline {
+  color: #a66b4b;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.pmcs-service-blog .section-title__title {
+  color: #171717;
+  font-size: clamp(28px, 3.5vw, 45px);
+  font-weight: 800;
+  line-height: 1.3;
+  margin: 12px 0;
+}
+
+.pmcs-blog-intro {
+  max-width: 650px;
+  margin: 12px auto 0;
+  color: #78675d;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Fixed Three Column Grid */
+
+.pmcs-blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  align-items: stretch;
+  gap: 25px;
+  width: 100%;
+  min-width: 0;
+}
+
+/* Service Cards */
+
+.pmcs-service-blog .pmcs-blog-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+
+  border: 1px solid #c58e70;
+  border-radius: 17px;
+
+  background: linear-gradient(
+    145deg,
+    #171717,
+    #292524
+  );
+
+  box-shadow: 0 8px 25px rgba(41, 37, 36, 0.12);
+  overflow: hidden;
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.pmcs-service-blog .pmcs-blog-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(41, 37, 36, 0.2);
+}
+
+/* Middle Card Different Colour */
+
+.pmcs-service-blog .pmcs-blog-card:nth-child(2) {
+  background: linear-gradient(
+    145deg,
+    #c58e70,
+    #e8c3aa
+  );
+}
+
+/* Service Image */
+
+.pmcs-service-blog .blog-one__img-box {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.pmcs-service-blog .blog-one__img {
+  position: relative;
+  width: 100%;
+  height: 235px;
+  margin: 0;
+  border-radius: 0;
+  overflow: hidden;
+  background: #f3e4d9;
+}
+
+.pmcs-service-blog .blog-one__img::before,
+.pmcs-service-blog .blog-one__img::after {
+  display: none;
+}
+
+.pmcs-blog-image-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.pmcs-service-blog .blog-one__img img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  transition: transform 0.5s ease;
+}
+
+.pmcs-service-blog .pmcs-blog-card:hover img {
+  transform: scale(1.055);
+}
+
+/* Category Badge */
+
+.pmcs-service-blog .blog-one__tags {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  right: auto;
+  bottom: auto;
+  margin: 0;
+  padding: 0;
+  z-index: 3;
+}
+
+.pmcs-service-blog .blog-one__tags span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+
+  background: linear-gradient(
+    135deg,
+    #171717,
+    #292524
+  );
+
+  border: 1px solid #c58e70;
+  border-radius: 6px;
+
+  color: #e8c3aa;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.pmcs-service-blog .blog-one__tags i {
+  font-size: 12px;
+}
+
+/* Card Number */
+
+.pmcs-blog-number {
+  position: absolute;
+  right: 15px;
+  bottom: -20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 48px;
+  height: 48px;
+
+  background: linear-gradient(
+    135deg,
+    #c58e70,
+    #e8c3aa
+  );
+
+  border: 3px solid #171717;
+  border-radius: 10px;
+
+  color: #171717;
+  font-size: 19px;
+  font-weight: 800;
+  z-index: 4;
+}
+
+.pmcs-blog-card:nth-child(2) .pmcs-blog-number {
+  background: #171717;
+  border-color: #e8c3aa;
+  color: #e8c3aa;
+}
+
+/* Card Content */
+
+.pmcs-service-blog .blog-one__content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  padding: 30px 22px 22px;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.pmcs-blog-service-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  margin-bottom: 13px;
+  color: #e8c3aa;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.pmcs-blog-service-label i {
+  color: #c58e70;
+  font-size: 13px;
+}
+
+/* Service Title */
+
+.pmcs-service-blog .blog-one__title {
+  display: flex;
+  align-items: flex-start;
+  min-height: 60px;
+  margin: 0;
+
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.pmcs-service-blog .blog-one__title a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.pmcs-service-blog .blog-one__title a:hover {
+  color: #e8c3aa;
+}
+
+/* Decorative Line */
+
+.pmcs-blog-line {
+  width: 55px;
+  height: 3px;
+  margin: 12px 0 15px;
+  border-radius: 5px;
+
+  background: linear-gradient(
+    90deg,
+    #c58e70,
+    #e8c3aa
+  );
+}
+
+/* Description */
+
+.pmcs-service-blog .blog-one__text {
+  flex: 1;
+  margin: 0 0 18px;
+  padding: 0;
+
+  color: #f3e4d9;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.85;
+  overflow-wrap: break-word;
+}
+
+/* Service Features */
+
+.pmcs-blog-features {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.pmcs-blog-features span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  min-width: 0;
+  padding: 9px 5px;
+
+  background: rgba(197, 142, 112, 0.12);
+  border: 1px solid rgba(232, 195, 170, 0.2);
+  border-radius: 6px;
+
+  color: #e8c3aa;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.pmcs-blog-features i {
+  color: #c58e70;
+  flex-shrink: 0;
+}
+
+/* Explore Service Button */
+
+.pmcs-service-blog .blog-one__read-more {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+  min-height: 49px;
+  margin: auto 0 0;
+  padding: 8px 9px 8px 16px;
+
+  background: linear-gradient(
+    135deg,
+    #c58e70,
+    #e8c3aa
+  );
+
+  border: 1px solid #c58e70;
+  border-radius: 8px;
+
+  color: #171717;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.pmcs-service-blog .blog-one__read-more::before,
+.pmcs-service-blog .blog-one__read-more::after {
+  display: none;
+}
+
+.pmcs-blog-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 33px;
+  height: 33px;
+  flex-shrink: 0;
+
+  background: #171717;
+  color: #e8c3aa;
+  border-radius: 6px;
+  font-size: 12px;
+
+  transition: transform 0.3s ease;
+}
+
+.pmcs-service-blog .blog-one__read-more:hover {
+  background: #f7f0eb;
+  color: #171717;
+}
+
+.pmcs-service-blog .blog-one__read-more:hover
+.pmcs-blog-arrow {
+  transform: translateX(2px);
+}
+
+/* Middle Card Styling */
+
+.pmcs-blog-card:nth-child(2) .pmcs-blog-service-label,
+.pmcs-blog-card:nth-child(2) .pmcs-blog-service-label i {
+  color: #42332b;
+}
+
+.pmcs-blog-card:nth-child(2) .blog-one__title a {
+  color: #171717;
+}
+
+.pmcs-blog-card:nth-child(2) .blog-one__title a:hover {
+  color: #63412f;
+}
+
+.pmcs-blog-card:nth-child(2) .pmcs-blog-line {
+  background: #171717;
+}
+
+.pmcs-blog-card:nth-child(2) .blog-one__text {
+  color: #42332b;
+}
+
+.pmcs-blog-card:nth-child(2) .pmcs-blog-features span {
+  background: rgba(23, 23, 23, 0.08);
+  border-color: rgba(23, 23, 23, 0.15);
+  color: #171717;
+}
+
+.pmcs-blog-card:nth-child(2) .pmcs-blog-features i {
+  color: #171717;
+}
+
+.pmcs-blog-card:nth-child(2) .blog-one__read-more {
+  background: #171717;
+  color: #e8c3aa;
+  border-color: #171717;
+}
+
+.pmcs-blog-card:nth-child(2) .pmcs-blog-arrow {
+  background: #e8c3aa;
+  color: #171717;
+}
+
+.pmcs-blog-card:nth-child(2) .blog-one__read-more:hover {
+  background: #3c2c24;
+  color: #ffffff;
+}
+
+/* Keyboard Accessibility */
+
+.pmcs-service-blog a:focus-visible {
+  outline: 2px solid #a66b4b;
+  outline-offset: -3px;
+}
+
+/* Desktop Responsive */
+
+@media (max-width: 1199px) {
+  .pmcs-service-blog {
+    padding: 65px 0;
+  }
+
+  .pmcs-blog-grid {
+    gap: 18px;
+  }
+
+  .pmcs-service-blog .blog-one__img {
+    height: 210px;
+  }
+
+  .pmcs-service-blog .blog-one__content {
+    padding: 28px 16px 18px;
+  }
+
+  .pmcs-service-blog .blog-one__title {
+    font-size: 19px;
+    min-height: 54px;
+  }
+
+  .pmcs-blog-features {
+    gap: 5px;
+  }
+
+  .pmcs-blog-features span {
+    font-size: 10px;
+  }
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 991px) {
+  .pmcs-blog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .pmcs-service-blog .blog-one__img {
+    height: 225px;
+  }
+
+  .pmcs-service-blog .blog-one__content {
+    padding: 30px 20px 20px;
+  }
+
+  .pmcs-service-blog .blog-one__title {
+    font-size: 21px;
+    min-height: 58px;
+  }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 767px) {
+  .pmcs-service-blog {
+    padding: 45px 0;
+  }
+
+  .pmcs-service-blog .section-title {
+    margin-bottom: 25px;
+  }
+
+  .pmcs-service-blog .section-title__tagline {
+    font-size: 11px;
+    letter-spacing: 0.7px;
+  }
+
+  .pmcs-service-blog .section-title__title {
+    font-size: 28px;
+  }
+
+  .pmcs-blog-intro {
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+  .pmcs-blog-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: auto;
+    gap: 20px;
+  }
+
+  .pmcs-service-blog .pmcs-blog-card {
+    border-radius: 13px;
+  }
+
+  .pmcs-service-blog .blog-one__img {
+    height: auto;
+    aspect-ratio: 5 / 3;
+  }
+
+  .pmcs-service-blog .blog-one__content {
+    padding: 28px 18px 18px;
+  }
+
+  .pmcs-service-blog .blog-one__title {
+    font-size: 21px;
+    min-height: auto;
+  }
+
+  .pmcs-service-blog .blog-one__text {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .pmcs-service-blog .blog-one__tags {
+    top: 12px;
+    left: 12px;
+  }
+
+  .pmcs-service-blog .blog-one__tags span {
+    font-size: 10px;
+    padding: 8px 11px;
+  }
+
+  .pmcs-blog-features span {
+    font-size: 11px;
+  }
+
+  .pmcs-blog-number {
+    width: 43px;
+    height: 43px;
+    font-size: 17px;
+  }
+
+  .pmcs-service-blog .blog-one__read-more {
+    font-size: 13px;
+  }
+
+  .pmcs-service-blog .pmcs-blog-card:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pmcs-service-blog *,
+  .pmcs-service-blog *::before,
+  .pmcs-service-blog *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

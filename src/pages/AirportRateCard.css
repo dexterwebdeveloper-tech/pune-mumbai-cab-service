@@ -1,0 +1,1115 @@
+.pmarc-section {
+  --arc-black: #171717;
+  --arc-dark: #0d0d0d;
+  --arc-charcoal: #292524;
+  --arc-rose: #c58e70;
+  --arc-copper: #a66b4b;
+  --arc-champagne: #e8c3aa;
+  --arc-beige: #f3e4d9;
+  --arc-background: #f7f0eb;
+  --arc-border: #d8b49d;
+  --arc-text: #42332b;
+
+  --arc-dark-gradient: linear-gradient(
+    135deg,
+    #0d0d0d,
+    #171717,
+    #332a25
+  );
+
+  --arc-rose-gradient: linear-gradient(
+    135deg,
+    #c58e70,
+    #e8c3aa
+  );
+
+  --arc-light-gradient: linear-gradient(
+    135deg,
+    #e8c3aa,
+    #f3e4d9
+  );
+
+  width: 100%;
+  padding: 45px 0;
+  background: var(--arc-background);
+}
+
+.pmarc-section *,
+.pmarc-section *::before,
+.pmarc-section *::after {
+  box-sizing: border-box;
+}
+
+.pmarc-section a {
+  text-decoration: none;
+}
+
+.pmarc-container {
+  width: 100%;
+  max-width: 1320px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+/* Section Heading */
+
+.pmarc-heading {
+  position: relative;
+  overflow: hidden;
+  padding: 35px 25px;
+  margin-bottom: 20px;
+  background: var(--arc-dark-gradient);
+  border: 1px solid var(--arc-copper);
+  border-bottom: 5px solid var(--arc-rose);
+  border-radius: 15px;
+  text-align: center;
+  isolation: isolate;
+}
+
+.pmarc-heading::before,
+.pmarc-heading::after {
+  content: "";
+  position: absolute;
+  width: 270px;
+  height: 270px;
+  border: 35px solid rgba(197, 142, 112, 0.09);
+  border-radius: 50%;
+  z-index: -1;
+}
+
+.pmarc-heading::before {
+  top: -150px;
+  left: -100px;
+}
+
+.pmarc-heading::after {
+  bottom: -170px;
+  right: -100px;
+}
+
+.pmarc-heading-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 9px 15px;
+  margin-bottom: 15px;
+  background: var(--arc-rose-gradient);
+  color: var(--arc-black);
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.pmarc-heading h2 {
+  color: #ffffff;
+  font-size: clamp(26px, 3.5vw, 40px);
+  font-weight: 900;
+  line-height: 1.35;
+  margin: 0 0 15px;
+}
+
+.pmarc-heading h2 span {
+  color: var(--arc-champagne);
+}
+
+.pmarc-heading p {
+  max-width: 850px;
+  color: var(--arc-beige);
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0 auto;
+}
+
+.pmarc-heading-line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+  color: var(--arc-rose);
+  font-size: 22px;
+}
+
+.pmarc-heading-line span {
+  width: 55px;
+  height: 2px;
+  background: var(--arc-rose-gradient);
+}
+
+/* Highlights */
+
+.pmarc-highlights {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.pmarc-highlights > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 17px 12px;
+  background: var(--arc-rose-gradient);
+  color: var(--arc-black);
+  border: 1px solid var(--arc-copper);
+  border-bottom: 3px solid var(--arc-black);
+  border-radius: 8px;
+}
+
+.pmarc-highlights > div:nth-child(even) {
+  background: var(--arc-dark-gradient);
+  color: var(--arc-champagne);
+  border-bottom-color: var(--arc-rose);
+}
+
+.pmarc-highlights i {
+  font-size: 21px;
+  flex-shrink: 0;
+}
+
+.pmarc-highlights span {
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+/* Main Rate Card Grid */
+
+.pmarc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 24px;
+}
+
+.pmarc-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  background: var(--arc-light-gradient);
+  border: 1px solid var(--arc-copper);
+  border-bottom: 5px solid var(--arc-copper);
+  border-radius: 13px;
+  box-shadow: 0 5px 18px rgba(166, 107, 75, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pmarc-card:nth-child(4n + 2),
+.pmarc-card:nth-child(4n + 3) {
+  background: var(--arc-dark-gradient);
+  border-bottom-color: var(--arc-rose);
+}
+
+.pmarc-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(166, 107, 75, 0.22);
+}
+
+/* Vehicle Card Header */
+
+.pmarc-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px;
+  background: var(--arc-dark-gradient);
+  border-bottom: 3px solid var(--arc-rose);
+}
+
+.pmarc-category {
+  display: block;
+  color: var(--arc-rose);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.pmarc-card-header h3 {
+  color: var(--arc-champagne);
+  font-size: 27px;
+  font-weight: 900;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.pmarc-number {
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--arc-rose);
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.pmarc-card:nth-child(4n + 2) .pmarc-card-header,
+.pmarc-card:nth-child(4n + 3) .pmarc-card-header {
+  background: var(--arc-rose-gradient);
+  border-bottom-color: var(--arc-copper);
+}
+
+.pmarc-card:nth-child(4n + 2) .pmarc-category,
+.pmarc-card:nth-child(4n + 3) .pmarc-category {
+  color: var(--arc-text);
+}
+
+.pmarc-card:nth-child(4n + 2) .pmarc-card-header h3,
+.pmarc-card:nth-child(4n + 3) .pmarc-card-header h3 {
+  color: var(--arc-black);
+}
+
+.pmarc-card:nth-child(4n + 2) .pmarc-number,
+.pmarc-card:nth-child(4n + 3) .pmarc-number {
+  -webkit-text-stroke-color: var(--arc-black);
+}
+
+/* Vehicle Image And Starting Price */
+
+.pmarc-vehicle {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  align-items: stretch;
+  gap: 13px;
+  padding: 17px;
+}
+
+.pmarc-vehicle-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 165px;
+  overflow: hidden;
+  padding: 8px;
+  background: #ffffff;
+  border: 1px solid var(--arc-border);
+  border-radius: 9px;
+}
+
+.pmarc-vehicle-image img {
+  display: block;
+  width: 100%;
+  height: 165px;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.pmarc-vehicle-image:hover img {
+  transform: scale(1.06);
+}
+
+.pmarc-vehicle-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 9px;
+  min-width: 0;
+  padding: 15px;
+  background: var(--arc-dark-gradient);
+  border: 1px solid var(--arc-copper);
+  border-radius: 9px;
+}
+
+.pmarc-starting-label {
+  color: var(--arc-rose);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+}
+
+.pmarc-starting-price {
+  color: var(--arc-champagne);
+  font-size: clamp(25px, 3vw, 36px);
+  font-weight: 900;
+  line-height: 1.3;
+  margin-bottom: 5px;
+}
+
+.pmarc-capacity {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--arc-beige);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.pmarc-capacity i {
+  color: var(--arc-rose);
+  font-size: 13px;
+}
+
+.pmarc-card:nth-child(4n + 2) .pmarc-vehicle-details,
+.pmarc-card:nth-child(4n + 3) .pmarc-vehicle-details {
+  background: var(--arc-rose-gradient);
+}
+
+.pmarc-card:nth-child(4n + 2) .pmarc-starting-label,
+.pmarc-card:nth-child(4n + 3) .pmarc-starting-label,
+.pmarc-card:nth-child(4n + 2) .pmarc-capacity,
+.pmarc-card:nth-child(4n + 3) .pmarc-capacity {
+  color: var(--arc-text);
+}
+
+.pmarc-card:nth-child(4n + 2) .pmarc-starting-price,
+.pmarc-card:nth-child(4n + 3) .pmarc-starting-price,
+.pmarc-card:nth-child(4n + 2) .pmarc-capacity i,
+.pmarc-card:nth-child(4n + 3) .pmarc-capacity i {
+  color: var(--arc-black);
+}
+
+/* Description */
+
+.pmarc-description {
+  flex: 1;
+  color: var(--arc-text);
+  font-size: 13px;
+  line-height: 1.85;
+  padding: 0 17px 17px;
+}
+
+.pmarc-card:nth-child(4n + 2) .pmarc-description,
+.pmarc-card:nth-child(4n + 3) .pmarc-description {
+  color: var(--arc-beige);
+}
+
+/* Airport Route Rates */
+
+.pmarc-rates {
+  overflow: hidden;
+  margin: 0 17px 17px;
+  border: 1px solid var(--arc-copper);
+  border-radius: 9px;
+}
+
+.pmarc-table-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 15px;
+  background: var(--arc-black);
+  color: var(--arc-champagne);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.pmarc-table-heading span:first-child {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pmarc-table-heading i {
+  color: var(--arc-rose);
+}
+
+.pmarc-route {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 13px;
+  min-height: 105px;
+  padding: 15px;
+  background: var(--arc-beige);
+  border-bottom: 1px solid var(--arc-border);
+  transition: background 0.3s ease;
+}
+
+.pmarc-route:nth-child(odd) {
+  background: var(--arc-champagne);
+}
+
+.pmarc-route:last-child {
+  border-bottom: 0;
+}
+
+.pmarc-route:hover {
+  background: #ddb397;
+}
+
+.pmarc-route-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: #865137;
+}
+
+.pmarc-route-icon i {
+  font-size: 13px;
+}
+
+.pmarc-route-icon span {
+  height: 21px;
+  border-left: 2px dashed var(--arc-copper);
+}
+
+.pmarc-route-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  min-width: 0;
+}
+
+.pmarc-route-details strong {
+  color: var(--arc-black);
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.pmarc-route-details small {
+  color: #865137;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.pmarc-fare-details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  min-width: 100px;
+}
+
+.pmarc-fare-details > strong {
+  color: var(--arc-black);
+  font-size: 23px;
+  font-weight: 900;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.pmarc-route-book {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  width: 100%;
+  min-height: 34px;
+  padding: 8px 13px;
+  background: #128c4e;
+  color: #ffffff;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 800;
+  transition: background 0.3s ease;
+}
+
+.pmarc-route-book i {
+  font-size: 16px;
+}
+
+.pmarc-route-book:hover {
+  background: #08743e;
+  color: #ffffff;
+}
+
+/* Dark Card Route Variations */
+
+.pmarc-card:nth-child(4n + 2) .pmarc-table-heading,
+.pmarc-card:nth-child(4n + 3) .pmarc-table-heading {
+  background: var(--arc-rose-gradient);
+  color: var(--arc-black);
+}
+
+.pmarc-card:nth-child(4n + 2) .pmarc-table-heading i,
+.pmarc-card:nth-child(4n + 3) .pmarc-table-heading i {
+  color: var(--arc-black);
+}
+
+.pmarc-card:nth-child(4n + 2) .pmarc-route,
+.pmarc-card:nth-child(4n + 3) .pmarc-route {
+  background: #211d1b;
+  border-bottom-color: rgba(197, 142, 112, 0.3);
+}
+
+.pmarc-card:nth-child(4n + 2) .pmarc-route:nth-child(odd),
+.pmarc-card:nth-child(4n + 3) .pmarc-route:nth-child(odd) {
+  background: #332a25;
+}
+
+.pmarc-card:nth-child(4n + 2) .pmarc-route:hover,
+.pmarc-card:nth-child(4n + 3) .pmarc-route:hover {
+  background: #42332b;
+}
+
+.pmarc-card:nth-child(4n + 2) .pmarc-route-details strong,
+.pmarc-card:nth-child(4n + 3) .pmarc-route-details strong,
+.pmarc-card:nth-child(4n + 2) .pmarc-fare-details > strong,
+.pmarc-card:nth-child(4n + 3) .pmarc-fare-details > strong {
+  color: var(--arc-champagne);
+}
+
+.pmarc-card:nth-child(4n + 2) .pmarc-route-icon,
+.pmarc-card:nth-child(4n + 3) .pmarc-route-icon,
+.pmarc-card:nth-child(4n + 2) .pmarc-route-details small,
+.pmarc-card:nth-child(4n + 3) .pmarc-route-details small {
+  color: var(--arc-rose);
+}
+
+/* Card Footer */
+
+.pmarc-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px 17px;
+  background: var(--arc-dark-gradient);
+  border-top: 2px solid var(--arc-rose);
+}
+
+.pmarc-card-footer > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--arc-beige);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pmarc-card-footer i {
+  color: var(--arc-rose);
+}
+
+.pmarc-card-footer > a {
+  color: var(--arc-champagne);
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.pmarc-card:nth-child(4n + 2) .pmarc-card-footer,
+.pmarc-card:nth-child(4n + 3) .pmarc-card-footer {
+  background: var(--arc-rose-gradient);
+  border-top-color: var(--arc-copper);
+}
+
+.pmarc-card:nth-child(4n + 2) .pmarc-card-footer > div,
+.pmarc-card:nth-child(4n + 3) .pmarc-card-footer > div,
+.pmarc-card:nth-child(4n + 2) .pmarc-card-footer > a,
+.pmarc-card:nth-child(4n + 3) .pmarc-card-footer > a,
+.pmarc-card:nth-child(4n + 2) .pmarc-card-footer i,
+.pmarc-card:nth-child(4n + 3) .pmarc-card-footer i {
+  color: var(--arc-black);
+}
+
+/* Important Booking Information */
+
+.pmarc-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 20px;
+  margin-top: 25px;
+  background: var(--arc-light-gradient);
+  border: 1px solid var(--arc-copper);
+  border-left: 5px solid var(--arc-copper);
+  border-radius: 9px;
+}
+
+.pmarc-note-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  background: var(--arc-black);
+  color: var(--arc-champagne);
+  border-radius: 7px;
+  font-size: 20px;
+}
+
+.pmarc-note h4 {
+  color: var(--arc-black);
+  font-size: 17px;
+  font-weight: 800;
+  margin: 0 0 7px;
+}
+
+.pmarc-note p {
+  color: var(--arc-text);
+  font-size: 13px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+/* Contact Section */
+
+.pmarc-contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  padding: 25px;
+  margin-top: 20px;
+  background: var(--arc-dark-gradient);
+  border: 1px solid var(--arc-copper);
+  border-bottom: 4px solid var(--arc-rose);
+  border-radius: 12px;
+}
+
+.pmarc-contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 75px;
+  height: 75px;
+  flex-shrink: 0;
+  background: var(--arc-rose-gradient);
+  color: var(--arc-black);
+  border-radius: 10px;
+  font-size: 33px;
+}
+
+.pmarc-contact-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.pmarc-contact-content > span {
+  display: block;
+  color: var(--arc-rose);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.pmarc-contact-content h3 {
+  color: var(--arc-champagne);
+  font-size: 23px;
+  font-weight: 900;
+  line-height: 1.4;
+  margin: 0 0 8px;
+}
+
+.pmarc-contact-content p {
+  color: var(--arc-beige);
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.pmarc-contact-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  flex-shrink: 0;
+}
+
+.pmarc-contact-actions a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 12px 18px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.pmarc-whatsapp {
+  background: #128c4e;
+  color: #ffffff;
+}
+
+.pmarc-whatsapp:hover {
+  background: #08743e;
+  color: #ffffff;
+}
+
+.pmarc-call {
+  background: var(--arc-rose-gradient);
+  color: var(--arc-black);
+}
+
+.pmarc-call:hover {
+  background: var(--arc-champagne);
+  color: var(--arc-black);
+}
+
+.pmarc-section a:focus-visible {
+  outline: 3px solid var(--arc-copper);
+  outline-offset: 3px;
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 991px) {
+  .pmarc-section {
+    padding: 35px 0;
+  }
+
+  .pmarc-container {
+    padding: 0 15px;
+  }
+
+  .pmarc-highlights {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pmarc-grid {
+    gap: 16px;
+  }
+
+  .pmarc-card-header {
+    padding: 16px;
+  }
+
+  .pmarc-card-header h3 {
+    font-size: 23px;
+  }
+
+  .pmarc-vehicle {
+    padding: 12px;
+    gap: 9px;
+  }
+
+  .pmarc-vehicle-image {
+    min-height: 130px;
+  }
+
+  .pmarc-vehicle-image img {
+    height: 130px;
+  }
+
+  .pmarc-vehicle-details {
+    padding: 10px;
+  }
+
+  .pmarc-capacity {
+    font-size: 11px;
+  }
+
+  .pmarc-description {
+    padding: 0 12px 13px;
+  }
+
+  .pmarc-rates {
+    margin: 0 12px 12px;
+  }
+
+  .pmarc-route {
+    padding: 12px 10px;
+    gap: 8px;
+  }
+
+  .pmarc-route-details strong {
+    font-size: 12px;
+  }
+
+  .pmarc-fare-details {
+    min-width: 85px;
+  }
+
+  .pmarc-fare-details > strong {
+    font-size: 21px;
+  }
+
+  .pmarc-contact {
+    flex-wrap: wrap;
+  }
+
+  .pmarc-contact-actions {
+    flex-direction: row;
+    width: 100%;
+  }
+
+  .pmarc-contact-actions a {
+    flex: 1;
+  }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 767px) {
+  .pmarc-section {
+    padding: 25px 0;
+  }
+
+  .pmarc-container {
+    padding: 0 10px;
+  }
+
+  .pmarc-heading {
+    padding: 25px 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+  }
+
+  .pmarc-heading-label {
+    font-size: 9px;
+    letter-spacing: 0.6px;
+    padding: 9px 11px;
+  }
+
+  .pmarc-heading h2 {
+    font-size: 27px;
+    line-height: 1.4;
+  }
+
+  .pmarc-heading p {
+    font-size: 12px;
+    line-height: 1.85;
+  }
+
+  .pmarc-highlights {
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+
+  .pmarc-highlights > div {
+    justify-content: flex-start;
+    padding: 12px 10px;
+    gap: 8px;
+  }
+
+  .pmarc-highlights i {
+    font-size: 17px;
+  }
+
+  .pmarc-highlights span {
+    font-size: 10px;
+  }
+
+  .pmarc-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: auto;
+    gap: 20px;
+  }
+
+  .pmarc-card {
+    border-radius: 10px;
+  }
+
+  .pmarc-card-header {
+    padding: 15px;
+  }
+
+  .pmarc-card-header h3 {
+    font-size: 24px;
+  }
+
+  .pmarc-category {
+    font-size: 10px;
+  }
+
+  .pmarc-number {
+    font-size: 40px;
+  }
+
+  .pmarc-vehicle {
+    grid-template-columns: 1.3fr 1fr;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .pmarc-vehicle-image img {
+    height: 135px;
+  }
+
+  .pmarc-vehicle-details {
+    padding: 12px 10px;
+    gap: 7px;
+  }
+
+  .pmarc-starting-label {
+    font-size: 9px;
+  }
+
+  .pmarc-starting-price {
+    font-size: 28px;
+  }
+
+  .pmarc-capacity {
+    font-size: 11px;
+  }
+
+  .pmarc-description {
+    font-size: 12px;
+    padding: 0 12px 13px;
+  }
+
+  .pmarc-table-heading {
+    padding: 12px;
+    font-size: 11px;
+  }
+
+  .pmarc-route {
+    min-height: 95px;
+    padding: 12px 10px;
+    gap: 9px;
+    grid-template-columns: 17px minmax(0, 1fr) auto;
+  }
+
+  .pmarc-route-details strong {
+    font-size: 13px;
+  }
+
+  .pmarc-fare-details {
+    min-width: 90px;
+  }
+
+  .pmarc-fare-details > strong {
+    font-size: 22px;
+  }
+
+  .pmarc-route-book {
+    min-height: 34px;
+    font-size: 11px;
+  }
+
+  .pmarc-card-footer {
+    padding: 13px 12px;
+  }
+
+  .pmarc-card-footer > div {
+    font-size: 11px;
+  }
+
+  .pmarc-card-footer > a {
+    font-size: 13px;
+  }
+
+  .pmarc-note {
+    padding: 13px;
+    gap: 10px;
+    margin-top: 18px;
+  }
+
+  .pmarc-note-icon {
+    width: 35px;
+    height: 35px;
+    font-size: 17px;
+  }
+
+  .pmarc-note h4 {
+    font-size: 15px;
+  }
+
+  .pmarc-note p {
+    font-size: 12px;
+  }
+
+  .pmarc-contact {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px 15px;
+    gap: 14px;
+  }
+
+  .pmarc-contact-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 23px;
+  }
+
+  .pmarc-contact-content h3 {
+    font-size: 21px;
+  }
+
+  .pmarc-contact-content p {
+    font-size: 12px;
+  }
+
+  .pmarc-contact-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .pmarc-contact-actions a {
+    padding: 12px 8px;
+    font-size: 11px;
+    gap: 6px;
+  }
+}
+
+/* Small Mobile Responsive */
+
+@media (max-width: 380px) {
+  .pmarc-container {
+    padding: 0 8px;
+  }
+
+  .pmarc-heading h2 {
+    font-size: 24px;
+  }
+
+  .pmarc-vehicle {
+    padding: 9px;
+    gap: 7px;
+  }
+
+  .pmarc-vehicle-image img {
+    height: 115px;
+  }
+
+  .pmarc-starting-price {
+    font-size: 24px;
+  }
+
+  .pmarc-capacity {
+    font-size: 10px;
+  }
+
+  .pmarc-rates {
+    margin: 0 9px 9px;
+  }
+
+  .pmarc-route {
+    padding: 10px 8px;
+    gap: 7px;
+  }
+
+  .pmarc-route-details strong {
+    font-size: 12px;
+  }
+
+  .pmarc-fare-details {
+    min-width: 78px;
+  }
+
+  .pmarc-fare-details > strong {
+    font-size: 20px;
+  }
+
+  .pmarc-card-footer > div {
+    font-size: 10px;
+  }
+
+  .pmarc-card-footer > a {
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pmarc-card,
+  .pmarc-vehicle-image img,
+  .pmarc-route,
+  .pmarc-route-book {
+    transition: none;
+  }
+
+  .pmarc-card:hover,
+  .pmarc-vehicle-image:hover img {
+    transform: none;
+  }
+}
